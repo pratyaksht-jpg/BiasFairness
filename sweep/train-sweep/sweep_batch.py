@@ -14,6 +14,7 @@ elif is_tabular:
     backbone = 'cusMLP'
     batch_size = 512
 else:
+    backbone = 'cusResNet18'
     batch_size = 1024
     
     
