@@ -1,0 +1,2 @@
+{"time":"2026-01-11T15:28:48.287603+05:30","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2026-01-11T15:28:48.287628245+05:30","level":"ERROR+4","msg":"stream_init: failed to fetch credentials: api: couldn't get API key: settings: failed to get API key from netrc: open /home/pratyakshtandon/.netrc: no such file or directory"}

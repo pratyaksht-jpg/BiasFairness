@@ -1,0 +1,89 @@
+Random seed:  [82, 22, 65]
+loaded dataset  HAM10000
+Training epoch 0: AUC:nan
+Training epoch 0: loss:0.32242562202923747
+Validation epoch 1: validation loss:0.28223192850585843, AUC:nan
+saving best model in epoch  0  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/82_best.pth
+Finish training epoch 1, Val AUC: nan, time used: 0:00:09.357074
+Training completed. Establishing CEbUTAI thresholds...
+Determined majority class: 0 with 6827 samples
+Class distribution: {0: 6827, 1: 1140}
+Establishing CEbUTAI thresholds...
+CEbUTAI Thresholds established:
+  Uncertainty threshold (τ_unc): 0.2197
+  Confidence threshold (τ_conf): 0.9110
+  Majority class: 0
+Training epoch 1: AUC:nan
+Training epoch 1: loss:0.26388777400475427
+Validation epoch 2: validation loss:0.26703632055003135, AUC:nan
+saving best model in epoch  1  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/82_best.pth
+Finish training epoch 2, Val AUC: nan, time used: 0:00:09.150890
+Training epoch 2: AUC:nan
+Training epoch 2: loss:0.2408510647325152
+Validation epoch 3: validation loss:0.29069418948693354, AUC:89.7521945267847
+Finish training epoch 3, Val AUC: 89.7521945267847, time used: 0:00:09.261891
+Training epoch 3: AUC:nan
+Training epoch 3: loss:0.22157699597558103
+Validation epoch 4: validation loss:0.2770305038964162, AUC:nan
+Finish training epoch 4, Val AUC: nan, time used: 0:00:09.079042
+Training epoch 4: AUC:nan
+Training epoch 4: loss:0.2017997575691905
+Validation epoch 5: validation loss:0.27291884045803644, AUC:nan
+Finish training epoch 5, Val AUC: nan, time used: 0:00:09.074212
+Training epoch 5: AUC:nan
+Training epoch 5: loss:0.18925392634448518
+Validation epoch 6: validation loss:0.2637272016679654, AUC:nan
+saving best model in epoch  5  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/82_best.pth
+Finish training epoch 6, Val AUC: nan, time used: 0:00:09.338785
+Training epoch 6: AUC:nan
+Training epoch 6: loss:0.1669607287512187
+Validation epoch 7: validation loss:0.25253064240344236, AUC:nan
+saving best model in epoch  6  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/82_best.pth
+Finish training epoch 7, Val AUC: nan, time used: 0:00:09.339785
+Training epoch 7: AUC:nan
+Training epoch 7: loss:0.14879463015154124
+Validation epoch 8: validation loss:0.2971936284610238, AUC:nan
+Finish training epoch 8, Val AUC: nan, time used: 0:00:09.258398
+Training epoch 8: AUC:nan
+Training epoch 8: loss:0.14057661428015275
+Validation epoch 9: validation loss:0.3493945858151209, AUC:nan
+Finish training epoch 9, Val AUC: nan, time used: 0:00:09.226570
+Training epoch 9: AUC:nan
+Training epoch 9: loss:0.12869854333313055
+Validation epoch 10: validation loss:0.2987928821964831, AUC:nan
+Finish training epoch 10, Val AUC: nan, time used: 0:00:09.233198
+Testing, loaded model from  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/82_best.pth
+Testing with CEbUTAI correction: Enabled
+CEbUTAI correction applied to 167/1012 samples (16.50%)
+Debug - Array shapes: output=(1012,), target=(1012,), sensitive=(1012,), index=(1012,)
+Traceback (most recent call last):
+  File "main.py", line 35, in <module>
+    pred_df = model.test()
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 204, in test
+    log_dict = self._test(self.test_loader)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/CEbUTAI/CEbUTAI.py", line 342, in _test
+    log_dict, t_predictions, pred_df = calculate_metrics(
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/utils/evaluation.py", line 506, in calculate_metrics
+    log_dict['Overall BCE'] = bce_loss(tol_output, tol_target)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/utils/evaluation.py", line 208, in bce_loss
+    return loss.item()
+RuntimeError: CUDA error: device-side assert triggered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.
+
+Traceback (most recent call last):
+  File "main.py", line 35, in <module>
+    pred_df = model.test()
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 204, in test
+    log_dict = self._test(self.test_loader)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/CEbUTAI/CEbUTAI.py", line 342, in _test
+    log_dict, t_predictions, pred_df = calculate_metrics(
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/utils/evaluation.py", line 506, in calculate_metrics
+    log_dict['Overall BCE'] = bce_loss(tol_output, tol_target)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/utils/evaluation.py", line 208, in bce_loss
+    return loss.item()
+RuntimeError: CUDA error: device-side assert triggered
+CUDA kernel errors might be asynchronously reported at some other API call, so the stacktrace below might be incorrect.
+For debugging consider passing CUDA_LAUNCH_BLOCKING=1
+Compile with `TORCH_USE_CUDA_DSA` to enable device-side assertions.

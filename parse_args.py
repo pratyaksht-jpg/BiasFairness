@@ -34,6 +34,7 @@ def collect_args():
                             'GroupDRO',
                             'BayesCNN',
                             'resamplingSWAD',
+                            'CEbUTAI',
                         ])
 
     parser.add_argument('--experiment_name', type=str, default='test')
@@ -131,6 +132,11 @@ def collect_args():
     # BayesCNN
     parser.add_argument("--num_monte_carlo", type=int, default=10, help="Rho parameter for SAM.")
     
+    # CEbUTAI
+    parser.add_argument("--entropy_threshold_percentile", type=float, default=75.0, help="Percentile for entropy threshold in CEbUTAI")
+    parser.add_argument("--confidence_threshold", type=float, default=0.8, help="Confidence threshold for CEbUTAI")
+    parser.add_argument("--correction_strength", type=float, default=0.1, help="Strength of correction applied in CEbUTAI")
+    
     parser.set_defaults(cuda=True)
     
     # logging 
@@ -152,7 +158,7 @@ def create_exerpiment_setting(opt):
     
     opt['device'] = torch.device('cuda' if opt['cuda'] else 'cpu')
     
-    opt['save_folder'] = os.path.join('your_path/fariness_data/model_records', opt['dataset_name'], opt['sensitive_name'], opt['backbone'], opt['experiment'])
+    opt['save_folder'] = os.path.join('/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records', opt['dataset_name'], opt['sensitive_name'], opt['backbone'], opt['experiment'])
     opt['resume_path'] = opt['save_folder']
     basics.creat_folder(opt['save_folder'])
     
@@ -206,4 +212,17 @@ def create_exerpiment_setting(opt):
     else:
         wandb = None
         
+    # Add CEbUTAI-specific arguments
+    if opt['experiment'] == 'CEbUTAI':
+        opt['use_balanced_validation'] = True  # Force balanced validation
+        opt['track_corrections'] = True  # Track correction statistics
+        # Ensure parser arguments are available in opt dictionary
+        # These should already be there from vars(parser.parse_args()) but ensure they exist
+        if 'entropy_threshold_percentile' not in opt:
+            opt['entropy_threshold_percentile'] = 75.0
+        if 'confidence_threshold' not in opt:
+            opt['confidence_threshold'] = 0.8
+        if 'correction_strength' not in opt:
+            opt['correction_strength'] = 0.1
+    
     return opt, wandb

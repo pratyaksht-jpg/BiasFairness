@@ -1,0 +1,12 @@
+{"time":"2026-01-20T17:44:58.96866679+05:30","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2026-01-20T17:44:59.551611441+05:30","level":"INFO","msg":"stream: created new stream","id":"lv3oft2l"}
+{"time":"2026-01-20T17:44:59.551763175+05:30","level":"INFO","msg":"handler: started","stream_id":"lv3oft2l"}
+{"time":"2026-01-20T17:44:59.551967556+05:30","level":"INFO","msg":"stream: started","id":"lv3oft2l"}
+{"time":"2026-01-20T17:44:59.552061077+05:30","level":"INFO","msg":"writer: started","stream_id":"lv3oft2l"}
+{"time":"2026-01-20T17:44:59.55211929+05:30","level":"INFO","msg":"sender: started","stream_id":"lv3oft2l"}
+{"time":"2026-01-20T17:45:47.151801801+05:30","level":"INFO","msg":"api: retrying error","error":"Post \"https://api.wandb.ai/files/tandonpratyaksh-indian-institute-of-science/MEDFAIR/lv3oft2l/file_stream\": dial tcp: lookup api.wandb.ai on 127.0.0.53:53: server misbehaving"}
+{"time":"2026-01-20T17:47:59.665587524+05:30","level":"INFO","msg":"stream: closing","id":"lv3oft2l"}
+{"time":"2026-01-20T17:48:00.612696722+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-20T17:48:01.019172527+05:30","level":"INFO","msg":"handler: closed","stream_id":"lv3oft2l"}
+{"time":"2026-01-20T17:48:01.019355732+05:30","level":"INFO","msg":"sender: closed","stream_id":"lv3oft2l"}
+{"time":"2026-01-20T17:48:01.019375691+05:30","level":"INFO","msg":"stream: closed","id":"lv3oft2l"}

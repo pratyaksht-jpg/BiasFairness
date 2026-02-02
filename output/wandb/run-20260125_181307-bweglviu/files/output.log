@@ -1,0 +1,68 @@
+Random seed:  [87, 88, 52]
+loaded dataset  HAM10000
+Training epoch 0: AUC:86.2242625563556
+Training epoch 0: loss:0.30929879570007324
+Validation epoch 1: validation loss:0.33094852045178413, AUC:nan
+Finish training epoch 1, Val AUC: nan, time used: 0:00:07.997823
+Training epoch 1: AUC:93.0424113943995
+Training epoch 1: loss:0.22644130998849868
+Validation epoch 2: validation loss:0.29480006301309913, AUC:89.91237573948109
+Finish training epoch 2, Val AUC: 89.91237573948109, time used: 0:00:07.657789
+Training epoch 2: AUC:95.79116083748978
+Training epoch 2: loss:0.18391192212700844
+Validation epoch 3: validation loss:0.3105719042941928, AUC:90.11614888807676
+Finish training epoch 3, Val AUC: 90.11614888807676, time used: 0:00:07.647633
+Training epoch 3: AUC:96.89146624573253
+Training epoch 3: loss:0.1540430372059345
+Validation epoch 4: validation loss:0.40013900585472584, AUC:88.04633980123135
+Finish training epoch 4, Val AUC: 88.04633980123135, time used: 0:00:07.775864
+Training epoch 4: AUC:97.87207959765394
+Training epoch 4: loss:0.13262250193953515
+Validation epoch 5: validation loss:0.3129234001971781, AUC:89.82809361629393
+Finish training epoch 5, Val AUC: 89.82809361629393, time used: 0:00:07.725186
+Training epoch 5: AUC:98.93503068824802
+Training epoch 5: loss:0.09943886268138885
+Validation epoch 6: validation loss:0.354679636657238, AUC:88.33889743862358
+Finish training epoch 6, Val AUC: 88.33889743862358, time used: 0:00:07.737645
+Training epoch 6: AUC:99.22862376963437
+Training epoch 6: loss:0.08487912896275521
+Model converged at step 625, Start step = 626; Threshold = 0.121224,
+Validation epoch 7: validation loss:0.33034074306488037, AUC:88.74124028612542
+Finish training epoch 7, Val AUC: 88.74124028612542, time used: 0:00:07.816275
+Validation performance:  {'Val Overall AUC': 0.8929100829469833, 'Val auc-group_0': 0.8765076507650765, 'Val auc-group_1': 0.9135754326102852, 'Val Overall Acc': 0.8761609907120743, 'Val acc-group_0': 0.8539741219963032, 'Val acc-group_1': 0.9042056074766355, 'Val DP': 0.9395805621296665, 'Val EqOpp1': 0.9635266877894224, 'Val EqOpp0': 0.9791179117911791, 'Val EqOdd': 0.9713222997903007, 'Val EqOdd_0.5': 0.9849443355863736, 'Val EqOdd_specificity_0.8': 0.9665370122803165, 'Val EqOdd_sensitivity_0.8': 0.9575554773976057, 'Val Overall ECE': 0.052711135030865, 'Val Overall BCE': 0.30990569670026963, 'Val tpr_at_tnr_0': array(0.78465347), 'Val fnr_at_thres-group_0': 0.5742574257425743, 'Val fpr_at_thres-group_0': 0.020454545454545503, 'Val recall_at_thres-group_0': 0.42574257425742573, 'Val specificity_at_thres-group_0': 0.9795454545454545, 'Val ECE-group_0': 0.07704234791109765, 'Val BCE-group_0': 0.36410986000975376, 'Val tpr_at_tnr_1': array(0.83636364), 'Val fnr_at_thres-group_1': 0.6, 'Val fpr_at_thres-group_1': 0.01608579088471851, 'Val recall_at_thres-group_1': 0.4, 'Val specificity_at_thres-group_1': 0.9839142091152815, 'Val ECE-group_1': 0.04041793282476222, 'Val BCE-group_1': 0.24139062111515072, 'Val worst_auc': 0.8765076507650765, 'Val worst_group': 'auc-group_0', 'Val Overall FPR': 0.07872078720787208, 'Val Overall FNR': 0.358974358974359, 'Val FPR-group_0': 0.0955, 'Val FPR-group_1': 0.059, 'Val FNR-group_0': 0.3663, 'Val FNR-group_1': 0.3455}
+Traceback (most recent call last):
+  File "main.py", line 35, in <module>
+    pred_df = model.test()
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/SWAD/SWAD.py", line 166, in test
+    update_bn(self.train_loader, self.swad_model, device = self.device)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/SWAD/utils.py", line 125, in update_bn
+    model.train()
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/nn/modules/module.py", line 2456, in train
+    module.train(mode)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/nn/modules/module.py", line 2456, in train
+    module.train(mode)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torchvision/models/feature_extraction.py", line 328, in train
+    self.graph = self.train_graph
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1729, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'GraphModule' object has no attribute 'train_graph'
+Traceback (most recent call last):
+  File "main.py", line 35, in <module>
+    pred_df = model.test()
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/SWAD/SWAD.py", line 166, in test
+    update_bn(self.train_loader, self.swad_model, device = self.device)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/utils/_contextlib.py", line 116, in decorate_context
+    return func(*args, **kwargs)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/SWAD/utils.py", line 125, in update_bn
+    model.train()
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/nn/modules/module.py", line 2456, in train
+    module.train(mode)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/nn/modules/module.py", line 2456, in train
+    module.train(mode)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torchvision/models/feature_extraction.py", line 328, in train
+    self.graph = self.train_graph
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1729, in __getattr__
+    raise AttributeError(f"'{type(self).__name__}' object has no attribute '{name}'")
+AttributeError: 'GraphModule' object has no attribute 'train_graph'

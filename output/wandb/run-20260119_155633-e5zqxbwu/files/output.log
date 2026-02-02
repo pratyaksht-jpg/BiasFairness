@@ -1,0 +1,38 @@
+Random seed:  [52, 2, 47]
+loaded dataset  HAM10000
+Traceback (most recent call last):
+  File "main.py", line 31, in <module>
+    model = basics.get_model(opt, wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/utils/basics.py", line 36, in get_model
+    model = model_name(opt, wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/GroupDRO/GroupDRO.py", line 16, in __init__
+    super(GroupDRO, self).__init__(opt, wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 59, in __init__
+    self.set_data(opt)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 73, in set_data
+    self.train_data, self.val_data, self.test_data, self.train_loader, self.val_loader, self.test_loader, self.val_meta, self.test_meta = get_dataset(opt)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/datasets/utils.py", line 117, in get_dataset
+    weights = train_data.get_weights(resample_which = opt['resample_which'])
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/datasets/BaseDataset.py", line 78, in get_weights
+    sens_attr, group_num = self.group_counts(resample_which)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/datasets/BaseDataset.py", line 130, in group_counts
+    self._group_array = torch.LongTensor(group_array)
+TypeError: an integer is required (got type NoneType)
+Traceback (most recent call last):
+  File "main.py", line 31, in <module>
+    model = basics.get_model(opt, wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/utils/basics.py", line 36, in get_model
+    model = model_name(opt, wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/GroupDRO/GroupDRO.py", line 16, in __init__
+    super(GroupDRO, self).__init__(opt, wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 59, in __init__
+    self.set_data(opt)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 73, in set_data
+    self.train_data, self.val_data, self.test_data, self.train_loader, self.val_loader, self.test_loader, self.val_meta, self.test_meta = get_dataset(opt)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/datasets/utils.py", line 117, in get_dataset
+    weights = train_data.get_weights(resample_which = opt['resample_which'])
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/datasets/BaseDataset.py", line 78, in get_weights
+    sens_attr, group_num = self.group_counts(resample_which)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/datasets/BaseDataset.py", line 130, in group_counts
+    self._group_array = torch.LongTensor(group_array)
+TypeError: an integer is required (got type NoneType)

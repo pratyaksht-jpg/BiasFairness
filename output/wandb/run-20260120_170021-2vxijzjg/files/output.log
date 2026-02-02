@@ -1,0 +1,143 @@
+Random seed:  [68, 83, 76]
+loaded dataset  HAM10000
+Training epoch 0: AUC:0.790822701206118
+Training epoch 0: loss:0.7190929129719734
+Validation epoch 1: validation loss:0.7667942047119141, AUC:86.70246317847793
+saving best model in epoch  0  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/68_best.pth
+Finish training epoch 1, Val AUC: 86.70246317847793, time used: 0:00:10.935811
+Training epoch 1: AUC:0.8859671353555421
+Training epoch 1: loss:0.39279571548104286
+Validation epoch 2: validation loss:0.5767911672592163, AUC:89.0686599173684
+saving best model in epoch  1  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/68_best.pth
+Finish training epoch 2, Val AUC: 89.0686599173684, time used: 0:00:08.483635
+Training epoch 2: AUC:0.904620806529133
+Training epoch 2: loss:0.274393729865551
+Validation epoch 3: validation loss:0.4631677269935608, AUC:90.1543823130539
+saving best model in epoch  2  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/68_best.pth
+Finish training epoch 3, Val AUC: 90.1543823130539, time used: 0:00:09.103224
+Training epoch 3: AUC:0.9133099299741402
+Training epoch 3: loss:0.24562738835811615
+Validation epoch 4: validation loss:0.3100205361843109, AUC:90.26397956287255
+saving best model in epoch  3  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/68_best.pth
+Finish training epoch 4, Val AUC: 90.26397956287255, time used: 0:00:09.040891
+Training epoch 4: AUC:0.9365055509175848
+Training epoch 4: loss:0.21962044201791286
+Validation epoch 5: validation loss:0.2872163653373718, AUC:89.95805342668811
+saving best model in epoch  4  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/68_best.pth
+Finish training epoch 5, Val AUC: 89.95805342668811, time used: 0:00:08.647834
+Training epoch 5: AUC:0.9495938122339739
+Training epoch 5: loss:0.19058317504823208
+Validation epoch 6: validation loss:0.2630631625652313, AUC:90.46188538808465
+saving best model in epoch  5  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/68_best.pth
+Finish training epoch 6, Val AUC: 90.46188538808465, time used: 0:00:09.075091
+Training epoch 6: AUC:0.9608412065105545
+Training epoch 6: loss:0.1726500727236271
+Validation epoch 7: validation loss:0.26686152815818787, AUC:89.77985933705489
+Finish training epoch 7, Val AUC: 89.77985933705489, time used: 0:00:08.854192
+Training epoch 7: AUC:0.9692905886727343
+Training epoch 7: loss:0.15259146131575108
+Validation epoch 8: validation loss:0.29922646284103394, AUC:89.57406881761125
+Finish training epoch 8, Val AUC: 89.57406881761125, time used: 0:00:08.786099
+Training epoch 8: AUC:0.978490565843784
+Training epoch 8: loss:0.1333660688251257
+Validation epoch 9: validation loss:0.2874640226364136, AUC:89.74674362128236
+Finish training epoch 9, Val AUC: 89.74674362128236, time used: 0:00:08.552044
+Training epoch 9: AUC:0.9821847188034325
+Training epoch 9: loss:0.11799017153680325
+Validation epoch 10: validation loss:0.2776837646961212, AUC:90.30261456460718
+Finish training epoch 10, Val AUC: 90.30261456460718, time used: 0:00:08.780197
+Training epoch 10: AUC:0.9809756053241302
+Training epoch 10: loss:0.11735708452761173
+Validation epoch 11: validation loss:0.28406429290771484, AUC:91.0563913331441
+Finish training epoch 11, Val AUC: 91.0563913331441, time used: 0:00:08.759291
+Validation performance:  {'Val Overall AUC': 0.9046188538808465, 'Val auc-group_0': 0.8963771377137714, 'Val auc-group_1': 0.9117718742383623, 'Val Overall Acc': 0.8813209494324046, 'Val acc-group_0': 0.8539741219963032, 'Val acc-group_1': 0.9158878504672897, 'Val DP': 0.9251775009933145, 'Val EqOpp1': 0.9482573726541554, 'Val EqOpp0': 0.9807380738073808, 'Val EqOdd': 0.9644977232307681, 'Val EqOdd_0.5': 0.9757312628045647, 'Val EqOdd_specificity_0.8': 0.9492086809217115, 'Val EqOdd_sensitivity_0.8': 0.9610803372562458, 'Val Overall ECE': 0.029780619847900605, 'Val Overall BCE': 0.2669453967029441, 'Val tpr_at_tnr_0': array(0.8019802), 'Val fnr_at_thres-group_0': 0.594059405940594, 'Val fpr_at_thres-group_0': 0.025000000000000022, 'Val recall_at_thres-group_0': 0.40594059405940597, 'Val specificity_at_thres-group_0': 0.975, 'Val ECE-group_0': 0.03619601930596638, 'Val BCE-group_0': 0.3004324282465084, 'Val tpr_at_tnr_1': array(0.83636364), 'Val fnr_at_thres-group_1': 0.6363636363636364, 'Val fpr_at_thres-group_1': 0.018766756032171594, 'Val recall_at_thres-group_1': 0.36363636363636365, 'Val specificity_at_thres-group_1': 0.9812332439678284, 'Val ECE-group_1': 0.02898911233321181, 'Val BCE-group_1': 0.2246171629060556, 'Val worst_auc': 0.8963771377137714, 'Val worst_group': 'auc-group_0', 'Val Overall FPR': 0.07626076260762607, 'Val Overall FNR': 0.33974358974358976, 'Val FPR-group_0': 0.1, 'Val FPR-group_1': 0.0483, 'Val FNR-group_0': 0.3465, 'Val FNR-group_1': 0.3273}
+Testing, loaded model from  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/68_best.pth
+Finish testing, testing performance:
+{'Test Overall AUC': 0.88784199449571, 'Test auc-group_0': 0.9087630113773905, 'Test auc-group_1': 0.8479786636720944, 'Test Overall Acc': 0.8754940711462451, 'Test acc-group_0': 0.8706739526411658, 'Test acc-group_1': 0.8812095032397408, 'Test DP': 0.919311373122937, 'Test EqOpp1': 0.9713595089292814, 'Test EqOpp0': 0.8102564102564102, 'Test EqOdd': 0.8908079595928458, 'Test EqOdd_0.5': 0.9292282125901705, 'Test EqOdd_specificity_0.8': 0.8688533283423794, 'Test EqOdd_sensitivity_0.8': 0.8782699310930311, 'Test Overall ECE': 0.019459026342942547, 'Test Overall BCE': 0.26244616542721316, 'Test tpr_at_tnr_0': array(0.865), 'Test fnr_at_thres-group_0': 0.5666666666666667, 'Test fpr_at_thres-group_0': 0.030501089324618702, 'Test recall_at_thres-group_0': 0.43333333333333335, 'Test specificity_at_thres-group_0': 0.9694989106753813, 'Test ECE-group_0': 0.02959210620276997, 'Test BCE-group_0': 0.2713315606984875, 'Test tpr_at_tnr_1': array(0.69230769), 'Test fnr_at_thres-group_1': 0.6923076923076923, 'Test fpr_at_thres-group_1': 0.014598540145985384, 'Test recall_at_thres-group_1': 0.3076923076923077, 'Test specificity_at_thres-group_1': 0.9854014598540146, 'Test ECE-group_1': 0.026062005844176398, 'Test BCE-group_1': 0.2519103511638665, 'Test worst_auc': 0.8479786636720944, 'Test worst_group': 'auc-group_1', 'Test Overall FPR': 0.09540229885057472, 'Test Overall FNR': 0.3028169014084507, 'Test FPR-group_0': 0.1089, 'Test FPR-group_1': 0.0803, 'Test FNR-group_0': 0.2333, 'Test FNR-group_1': 0.4231}
+loaded dataset  HAM10000
+Training epoch 0: AUC:0.7990967252429485
+Training epoch 0: loss:0.5973636992275715
+Validation epoch 1: validation loss:0.5791690349578857, AUC:86.26959346516541
+saving best model in epoch  0  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/83_best.pth
+Finish training epoch 1, Val AUC: 86.26959346516541, time used: 0:00:09.396198
+Training epoch 1: AUC:0.8920505347049456
+Training epoch 1: loss:0.37438495084643364
+Validation epoch 2: validation loss:0.4874538779258728, AUC:89.82243668590533
+saving best model in epoch  1  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/83_best.pth
+Finish training epoch 2, Val AUC: 89.82243668590533, time used: 0:00:09.778262
+Training epoch 2: AUC:0.9116138300364989
+Training epoch 2: loss:0.2690878789871931
+Validation epoch 3: validation loss:0.3528754711151123, AUC:90.27659507364302
+saving best model in epoch  2  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/83_best.pth
+Finish training epoch 3, Val AUC: 90.27659507364302, time used: 0:00:09.557234
+Training epoch 3: AUC:0.926958654438188
+Training epoch 3: loss:0.23582347482442856
+Validation epoch 4: validation loss:0.28673630952835083, AUC:89.51256820260511
+saving best model in epoch  3  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/83_best.pth
+Finish training epoch 4, Val AUC: 89.51256820260511, time used: 0:00:09.440263
+Training epoch 4: AUC:0.9540799806041962
+Training epoch 4: loss:0.1936581078916788
+Validation epoch 5: validation loss:0.2954675555229187, AUC:90.70315703157033
+Finish training epoch 5, Val AUC: 90.70315703157033, time used: 0:00:09.630501
+Training epoch 5: AUC:0.9565663193343447
+Training epoch 5: loss:0.17400753311812878
+Validation epoch 6: validation loss:0.27053678035736084, AUC:89.6947046393541
+saving best model in epoch  5  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/83_best.pth
+Finish training epoch 6, Val AUC: 89.6947046393541, time used: 0:00:09.710620
+Training epoch 6: AUC:0.9682895253236059
+Training epoch 6: loss:0.1559705939143896
+Validation epoch 7: validation loss:0.27484142780303955, AUC:89.58983820607438
+Finish training epoch 7, Val AUC: 89.58983820607438, time used: 0:00:09.335645
+Training epoch 7: AUC:0.9731419670197932
+Training epoch 7: loss:0.13999974448233843
+Validation epoch 8: validation loss:0.2754117250442505, AUC:90.61642539502319
+Finish training epoch 8, Val AUC: 90.61642539502319, time used: 0:00:09.323000
+Training epoch 8: AUC:0.977396492801673
+Training epoch 8: loss:0.128665030002594
+Validation epoch 9: validation loss:0.2771933376789093, AUC:90.63692560002524
+Finish training epoch 9, Val AUC: 90.63692560002524, time used: 0:00:09.585478
+Training epoch 9: AUC:0.986112622370716
+Training epoch 9: loss:0.10880680941045284
+Validation epoch 10: validation loss:0.28289103507995605, AUC:89.7530513766676
+Finish training epoch 10, Val AUC: 89.7530513766676, time used: 0:00:09.431138
+Training epoch 10: AUC:0.9884871648189792
+Training epoch 10: loss:0.09989613480865955
+Validation epoch 11: validation loss:0.2877074182033539, AUC:90.65584886618097
+Finish training epoch 11, Val AUC: 90.65584886618097, time used: 0:00:09.443521
+Validation performance:  {'Val Overall AUC': 0.896947046393541, 'Val auc-group_0': 0.8816156615661566, 'Val auc-group_1': 0.9139166463563246, 'Val Overall Acc': 0.8740970072239422, 'Val acc-group_0': 0.844731977818854, 'Val acc-group_1': 0.9112149532710281, 'Val DP': 0.8947302503152694, 'Val EqOpp1': 0.9263465756763344, 'Val EqOpp0': 0.94995499549955, 'Val EqOdd': 0.9381507855879422, 'Val EqOdd_0.5': 0.9836794135177593, 'Val EqOdd_specificity_0.8': 0.9545513666648167, 'Val EqOdd_sensitivity_0.8': 0.9493084630178835, 'Val Overall ECE': 0.028683430815578833, 'Val Overall BCE': 0.2760979154817696, 'Val tpr_at_tnr_0': array(0.79207921), 'Val fnr_at_thres-group_0': 0.6138613861386139, 'Val fpr_at_thres-group_0': 0.036363636363636376, 'Val recall_at_thres-group_0': 0.38613861386138615, 'Val specificity_at_thres-group_0': 0.9636363636363636, 'Val ECE-group_0': 0.039349448202219195, 'Val BCE-group_0': 0.3233691607303458, 'Val tpr_at_tnr_1': array(0.89090909), 'Val fnr_at_thres-group_1': 0.6181818181818182, 'Val fpr_at_thres-group_1': 0.008042895442359255, 'Val recall_at_thres-group_1': 0.38181818181818183, 'Val specificity_at_thres-group_1': 0.9919571045576407, 'Val ECE-group_1': 0.02932555687877079, 'Val BCE-group_1': 0.2163461779128918, 'Val worst_auc': 0.8816156615661566, 'Val worst_group': 'auc-group_0', 'Val Overall FPR': 0.09348093480934809, 'Val Overall FNR': 0.2948717948717949, 'Val FPR-group_0': 0.1273, 'Val FPR-group_1': 0.0536, 'Val FNR-group_0': 0.2772, 'Val FNR-group_1': 0.3273}
+Testing, loaded model from  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/83_best.pth
+Finish testing, testing performance:
+{'Test Overall AUC': 0.8938319572608061, 'Test auc-group_0': 0.9031953522149602, 'Test auc-group_1': 0.8699700542766237, 'Test Overall Acc': 0.8488142292490118, 'Test acc-group_0': 0.8287795992714025, 'Test acc-group_1': 0.8725701943844493, 'Test DP': 0.8953723046418581, 'Test EqOpp1': 0.9361035574002513, 'Test EqOpp0': 0.8568376068376068, 'Test EqOdd': 0.896470582118929, 'Test EqOdd_0.5': 0.9245943932504688, 'Test EqOdd_specificity_0.8': 0.8972850372914778, 'Test EqOdd_sensitivity_0.8': 0.8832711910642352, 'Test Overall ECE': 0.0212338757351512, 'Test Overall BCE': 0.26727587543344467, 'Test tpr_at_tnr_0': array(0.84111111), 'Test fnr_at_thres-group_0': 0.6111111111111112, 'Test fpr_at_thres-group_0': 0.04575163398692805, 'Test recall_at_thres-group_0': 0.3888888888888889, 'Test specificity_at_thres-group_0': 0.954248366013072, 'Test ECE-group_0': 0.03485862145332691, 'Test BCE-group_0': 0.28452126500572855, 'Test tpr_at_tnr_1': array(0.78858561), 'Test fnr_at_thres-group_1': 0.7307692307692308, 'Test fpr_at_thres-group_1': 0.014598540145985384, 'Test recall_at_thres-group_1': 0.2692307692307692, 'Test specificity_at_thres-group_1': 0.9854014598540146, 'Test ECE-group_1': 0.018263841011676107, 'Test BCE-group_1': 0.24682723855399807, 'Test worst_auc': 0.8699700542766237, 'Test worst_group': 'auc-group_1', 'Test Overall FPR': 0.1310344827586207, 'Test Overall FNR': 0.2746478873239437, 'Test FPR-group_0': 0.1612, 'Test FPR-group_1': 0.0973, 'Test FNR-group_0': 0.2222, 'Test FNR-group_1': 0.3654}
+loaded dataset  HAM10000
+Traceback (most recent call last):
+  File "main.py", line 32, in <module>
+    pred_df = train(model, opt)
+  File "main.py", line 11, in train
+    ifbreak = model.train(epoch)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 154, in train
+    self._train(self.train_loader)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/GroupDRO/GroupDRO.py", line 77, in _train
+    loss.backward()
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/_tensor.py", line 521, in backward
+    torch.autograd.backward(
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/autograd/__init__.py", line 289, in backward
+    _engine_run_backward(
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/autograd/graph.py", line 769, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 98.00 MiB. GPU 0 has a total capacity of 23.66 GiB of which 97.88 MiB is free. Including non-PyTorch memory, this process has 22.27 GiB memory in use. Of the allocated memory 21.73 GiB is allocated by PyTorch, and 290.03 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+Traceback (most recent call last):
+  File "main.py", line 32, in <module>
+    pred_df = train(model, opt)
+  File "main.py", line 11, in train
+    ifbreak = model.train(epoch)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 154, in train
+    self._train(self.train_loader)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/GroupDRO/GroupDRO.py", line 77, in _train
+    loss.backward()
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/_tensor.py", line 521, in backward
+    torch.autograd.backward(
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/autograd/__init__.py", line 289, in backward
+    _engine_run_backward(
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/autograd/graph.py", line 769, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 98.00 MiB. GPU 0 has a total capacity of 23.66 GiB of which 97.88 MiB is free. Including non-PyTorch memory, this process has 22.27 GiB memory in use. Of the allocated memory 21.73 GiB is allocated by PyTorch, and 290.03 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)

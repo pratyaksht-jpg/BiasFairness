@@ -1,0 +1,51 @@
+Random seed:  [97, 46, 93]
+loaded dataset  HAM10000
+Training epoch 0: AUC:nan
+Training epoch 0: loss:0.3094446572463915
+Validation epoch 1: validation loss:0.27978680288938224, AUC:nan
+saving best model in epoch  0  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/97_best.pth
+Finish training epoch 1, Val AUC: nan, time used: 0:00:09.344189
+Training completed. Establishing CEbUTAI thresholds...
+Determined majority class: 0 with 6827 samples
+Class distribution: {0: 6827, 1: 1140}
+Establishing CEbUTAI thresholds...
+CEbUTAI Thresholds established:
+  Uncertainty threshold (τ_unc): 0.1920
+  Confidence threshold (τ_conf): 0.9228
+  Majority class: 0
+Training epoch 1: AUC:nan
+Training epoch 1: loss:0.26173527827523796
+Validation epoch 2: validation loss:0.28082389384508133, AUC:nan
+Finish training epoch 2, Val AUC: nan, time used: 0:00:09.002167
+Training epoch 2: AUC:nan
+Training epoch 2: loss:0.2357256703348045
+Validation epoch 3: validation loss:0.28793631716951973, AUC:nan
+Finish training epoch 3, Val AUC: nan, time used: 0:00:09.028816
+Training epoch 3: AUC:nan
+Training epoch 3: loss:0.20920976398729654
+Validation epoch 4: validation loss:0.3341307919167104, AUC:nan
+Finish training epoch 4, Val AUC: nan, time used: 0:00:09.136661
+Training epoch 4: AUC:nan
+Training epoch 4: loss:0.19330751327386342
+Validation epoch 5: validation loss:0.29362185372680916, AUC:nan
+Finish training epoch 5, Val AUC: nan, time used: 0:00:09.095659
+Traceback (most recent call last):
+  File "main.py", line 32, in <module>
+    pred_df = train(model, opt)
+  File "main.py", line 16, in train
+    pred_df = model.record_val()
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/CEbUTAI/CEbUTAI.py", line 448, in record_val
+    return self.create_prediction_dataframe()
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/CEbUTAI/CEbUTAI.py", line 465, in create_prediction_dataframe
+    corrected_output, _ = self.cebutai_correction(output, apply_cebutai=True)
+TypeError: cebutai_correction() got an unexpected keyword argument 'apply_cebutai'
+Traceback (most recent call last):
+  File "main.py", line 32, in <module>
+    pred_df = train(model, opt)
+  File "main.py", line 16, in train
+    pred_df = model.record_val()
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/CEbUTAI/CEbUTAI.py", line 448, in record_val
+    return self.create_prediction_dataframe()
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/CEbUTAI/CEbUTAI.py", line 465, in create_prediction_dataframe
+    corrected_output, _ = self.cebutai_correction(output, apply_cebutai=True)
+TypeError: cebutai_correction() got an unexpected keyword argument 'apply_cebutai'

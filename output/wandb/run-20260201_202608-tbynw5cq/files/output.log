@@ -1,0 +1,221 @@
+Random seed:  [44, 36, 86]
+loaded dataset  HAM10000
+Training epoch 0: AUC:78.76838243409145
+Training epoch 0: loss:0.9616938084363937
+Validation epoch 1: validation loss:1.0698894262313843, AUC:87.84495537263065
+saving best model in epoch  0  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/44_best.pth
+Finish training epoch 1, Val AUC: 87.84495537263065, time used: 0:00:11.011811
+Training completed. Establishing CEbUTAI thresholds...
+Determined majority class: 0 with 6827 samples
+Class distribution: {0: 6827, 1: 1140}
+Establishing CEbUTAI thresholds using reference logic...
+Avg unc: 95.5861514239263
+Avg con: 60.1825738542914
+CEbUTAI Thresholds established:
+  Uncertainty threshold (τ_unc): 0.9559
+  Confidence threshold (τ_conf): 0.6018
+  Majority class: 0
+  Total samples processed: 969
+  Correctly predicted class 0 samples: 283
+  Correctly predicted class 1 samples: 155
+  Ground truth class 0 samples: 813
+Training epoch 1: AUC:86.52120248383106
+Training epoch 1: loss:0.49604513496160507
+Validation epoch 2: validation loss:0.5638056397438049, AUC:89.2326615573848
+saving best model in epoch  1  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/44_best.pth
+Finish training epoch 2, Val AUC: 89.2326615573848, time used: 0:00:08.735272
+Training epoch 2: AUC:89.66838914208554
+Training epoch 2: loss:0.29764342680573463
+Validation epoch 3: validation loss:0.4884493947029114, AUC:90.9262938783234
+saving best model in epoch  2  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/44_best.pth
+Finish training epoch 3, Val AUC: 90.9262938783234, time used: 0:00:08.932686
+Training epoch 3: AUC:91.06206708067951
+Training epoch 3: loss:0.25337716192007065
+Validation epoch 4: validation loss:0.3115837872028351, AUC:91.45772226953038
+saving best model in epoch  3  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/44_best.pth
+Finish training epoch 4, Val AUC: 91.45772226953038, time used: 0:00:08.956341
+Training epoch 4: AUC:92.88888208318043
+Training epoch 4: loss:0.22742334567010403
+Validation epoch 5: validation loss:0.26188796758651733, AUC:90.97439051313589
+saving best model in epoch  4  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/44_best.pth
+Finish training epoch 5, Val AUC: 90.97439051313589, time used: 0:00:08.783124
+Training epoch 5: AUC:94.10739303661012
+Training epoch 5: loss:0.20787986367940903
+Validation epoch 6: validation loss:0.2588665187358856, AUC:91.17150786892485
+saving best model in epoch  5  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/44_best.pth
+Finish training epoch 6, Val AUC: 91.17150786892485, time used: 0:00:09.066401
+Training epoch 6: AUC:95.45083917333102
+Training epoch 6: loss:0.18495693616569042
+Validation epoch 7: validation loss:0.2700682580471039, AUC:90.62115621156211
+Finish training epoch 7, Val AUC: 90.62115621156211, time used: 0:00:08.864152
+Training epoch 7: AUC:96.57849074656836
+Training epoch 7: loss:0.1650058813393116
+Validation epoch 8: validation loss:0.2643336355686188, AUC:90.9262938783234
+Finish training epoch 8, Val AUC: 90.9262938783234, time used: 0:00:08.636844
+Training epoch 8: AUC:97.19784652617408
+Training epoch 8: loss:0.1523770708590746
+Validation epoch 9: validation loss:0.25894036889076233, AUC:91.20541205412053
+Finish training epoch 9, Val AUC: 91.20541205412053, time used: 0:00:08.491444
+Training epoch 9: AUC:98.14470333736007
+Training epoch 9: loss:0.12715386413037777
+Validation epoch 10: validation loss:0.2871209681034088, AUC:90.08893935093197
+Finish training epoch 10, Val AUC: 90.08893935093197, time used: 0:00:08.656879
+Training epoch 10: AUC:98.54156026481432
+Training epoch 10: loss:0.11101004853844643
+Validation epoch 11: validation loss:0.2946673035621643, AUC:88.13038130381304
+Finish training epoch 11, Val AUC: 88.13038130381304, time used: 0:00:08.762174
+Testing, loaded model from  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/44_best.pth
+Testing with CEbUTAI correction: Enabled
+CEbUTAI correction applied to 0/1012 samples (0.00%)
+Final validation before calculate_metrics:
+  Logit range: [-4.000000, 4.000000]
+  Probability range: [0.017986, 0.982014]
+  Target range: [0.000000, 1.000000]
+Finish testing, testing performance:
+{'Test Overall AUC': 0.8919540229885058, 'Test auc-group_0': 0.8934398450738319, 'Test auc-group_1': 0.8821822945910537, 'Test Overall Acc': 0.866600790513834, 'Test acc-group_0': 0.8451730418943534, 'Test acc-group_1': 0.8920086393088553, 'Test DP': 0.9264675219425069, 'Test EqOpp1': 0.9539303150294992, 'Test EqOpp0': 0.9730769230769232, 'Test EqOdd': 0.9635036190532112, 'Test EqOdd_0.5': 0.9129469992501337, 'Test EqOdd_specificity_0.8': 0.9292579075425791, 'Test EqOdd_sensitivity_0.8': 0.9416571251371595, 'Test Overall ECE': 0.032331567355192346, 'Test Overall BCE': 0.26608511805534363, 'Test tpr_at_tnr_0': array(0.82222222), 'Test fnr_at_thres-group_0': 0.5, 'Test fpr_at_thres-group_0': 0.034858387799564294, 'Test recall_at_thres-group_0': 0.5, 'Test specificity_at_thres-group_0': 0.9651416122004357, 'Test ECE-group_0': 0.04529624487967222, 'Test BCE-group_0': 0.29519444704055786, 'Test tpr_at_tnr_1': array(0.78846154), 'Test fnr_at_thres-group_1': 0.6538461538461539, 'Test fpr_at_thres-group_1': 0.014598540145985384, 'Test recall_at_thres-group_1': 0.34615384615384615, 'Test specificity_at_thres-group_1': 0.9854014598540146, 'Test ECE-group_1': 0.02772355281605061, 'Test BCE-group_1': 0.2315688282251358, 'Test worst_auc': 0.8821822945910537, 'Test worst_group': 'auc-group_1', 'Test CEbUTAI_correction_rate': 0.0, 'Test CEbUTAI_total_corrections': 0, 'Test CEbUTAI_tau_unc': 0.9558615142392629, 'Test CEbUTAI_tau_conf': 0.601825738542914}
+loaded dataset  HAM10000
+Training epoch 0: AUC:77.39952311266805
+Training epoch 0: loss:0.56451166421175
+Validation epoch 1: validation loss:0.5208223462104797, AUC:85.92187844955373
+saving best model in epoch  0  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/36_best.pth
+Finish training epoch 1, Val AUC: 85.92187844955373, time used: 0:00:09.171002
+Training completed. Establishing CEbUTAI thresholds...
+Determined majority class: 0 with 6827 samples
+Class distribution: {0: 6827, 1: 1140}
+Establishing CEbUTAI thresholds using reference logic...
+Avg unc: 90.23551472577721
+Avg con: 66.15552590933328
+CEbUTAI Thresholds established:
+  Uncertainty threshold (τ_unc): 0.9024
+  Confidence threshold (τ_conf): 0.6616
+  Majority class: 0
+  Total samples processed: 969
+  Correctly predicted class 0 samples: 674
+  Correctly predicted class 1 samples: 106
+  Ground truth class 0 samples: 813
+Training epoch 1: AUC:87.518153851683
+Training epoch 1: loss:0.36565446108579636
+Validation epoch 2: validation loss:0.5508285164833069, AUC:89.16406471757026
+Finish training epoch 2, Val AUC: 89.16406471757026, time used: 0:00:09.151786
+Training epoch 2: AUC:90.69182223422492
+Training epoch 2: loss:0.2702781278640032
+Validation epoch 3: validation loss:0.36374732851982117, AUC:90.03611189958053
+saving best model in epoch  2  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/36_best.pth
+Finish training epoch 3, Val AUC: 90.03611189958053, time used: 0:00:09.411679
+Training epoch 3: AUC:92.55477539418628
+Training epoch 3: loss:0.23131903819739819
+Validation epoch 4: validation loss:0.2829030156135559, AUC:90.23953701075472
+saving best model in epoch  3  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/36_best.pth
+Finish training epoch 4, Val AUC: 90.23953701075472, time used: 0:00:09.362144
+Training epoch 4: AUC:94.0932280924936
+Training epoch 4: loss:0.20843546092510223
+Validation epoch 5: validation loss:0.2632453739643097, AUC:90.71340713407135
+saving best model in epoch  4  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/36_best.pth
+Finish training epoch 5, Val AUC: 90.71340713407135, time used: 0:00:09.099925
+Training epoch 5: AUC:95.42072861317202
+Training epoch 5: loss:0.18690462410449982
+Validation epoch 6: validation loss:0.2707647383213043, AUC:90.34361497461128
+Finish training epoch 6, Val AUC: 90.34361497461128, time used: 0:00:09.273068
+Training epoch 6: AUC:96.61919949543574
+Training epoch 6: loss:0.16294009238481522
+Validation epoch 7: validation loss:0.2673165798187256, AUC:91.01066010660107
+Finish training epoch 7, Val AUC: 91.01066010660107, time used: 0:00:09.295858
+Training epoch 7: AUC:97.35510873001485
+Training epoch 7: loss:0.1443392988294363
+Validation epoch 8: validation loss:0.288223534822464, AUC:90.77175387138486
+Finish training epoch 8, Val AUC: 90.77175387138486, time used: 0:00:09.192071
+Training epoch 8: AUC:98.17391836696795
+Training epoch 8: loss:0.12262058164924383
+Validation epoch 9: validation loss:0.2685583829879761, AUC:91.49951114895765
+Finish training epoch 9, Val AUC: 91.49951114895765, time used: 0:00:09.288408
+Training epoch 9: AUC:98.60257787260892
+Training epoch 9: loss:0.11104570515453815
+Validation epoch 10: validation loss:0.28973379731178284, AUC:90.39407701769325
+Finish training epoch 10, Val AUC: 90.39407701769325, time used: 0:00:09.081625
+Testing, loaded model from  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/36_best.pth
+Testing with CEbUTAI correction: Enabled
+CEbUTAI correction applied to 0/1012 samples (0.00%)
+Final validation before calculate_metrics:
+  Logit range: [-4.000000, 4.000000]
+  Probability range: [0.017986, 0.982014]
+  Target range: [0.000000, 1.000000]
+Finish testing, testing performance:
+{'Test Overall AUC': 0.9016270033997086, 'Test auc-group_0': 0.9105543451948681, 'Test auc-group_1': 0.8855511884708964, 'Test Overall Acc': 0.8942687747035574, 'Test acc-group_0': 0.8888888888888888, 'Test acc-group_1': 0.9006479481641468, 'Test DP': 0.9113211926652425, 'Test EqOpp1': 0.9687037832164496, 'Test EqOpp0': 0.7290598290598291, 'Test EqOdd': 0.8488818061381393, 'Test EqOdd_0.5': 0.8730986667547423, 'Test EqOdd_specificity_0.8': 0.8581222881566377, 'Test EqOdd_sensitivity_0.8': 0.8618130863300464, 'Test Overall ECE': 0.03010984169864077, 'Test Overall BCE': 0.2586865723133087, 'Test tpr_at_tnr_0': array(0.84444444), 'Test fnr_at_thres-group_0': 0.48888888888888893, 'Test fpr_at_thres-group_0': 0.04575163398692805, 'Test recall_at_thres-group_0': 0.5111111111111111, 'Test specificity_at_thres-group_0': 0.954248366013072, 'Test ECE-group_0': 0.026939996896491458, 'Test BCE-group_0': 0.2737780809402466, 'Test tpr_at_tnr_1': array(0.84807692), 'Test fnr_at_thres-group_1': 0.7115384615384616, 'Test fpr_at_thres-group_1': 0.014598540145985384, 'Test recall_at_thres-group_1': 0.28846153846153844, 'Test specificity_at_thres-group_1': 0.9854014598540146, 'Test ECE-group_1': 0.041224076442790594, 'Test BCE-group_1': 0.24079187214374542, 'Test worst_auc': 0.8855511884708964, 'Test worst_group': 'auc-group_1', 'Test CEbUTAI_correction_rate': 0.0, 'Test CEbUTAI_total_corrections': 0, 'Test CEbUTAI_tau_unc': 0.9023551472577721, 'Test CEbUTAI_tau_conf': 0.6615552590933328}
+loaded dataset  HAM10000
+Training epoch 0: AUC:77.52312102225758
+Training epoch 0: loss:0.5963808260858059
+Validation epoch 1: validation loss:0.7079862952232361, AUC:86.35317122401993
+saving best model in epoch  0  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/86_best.pth
+Finish training epoch 1, Val AUC: 86.35317122401993, time used: 0:00:09.694918
+Training completed. Establishing CEbUTAI thresholds...
+Determined majority class: 0 with 6827 samples
+Class distribution: {0: 6827, 1: 1140}
+Establishing CEbUTAI thresholds using reference logic...
+Avg unc: 93.87446653046496
+Avg con: 62.256576183909566
+CEbUTAI Thresholds established:
+  Uncertainty threshold (τ_unc): 0.9387
+  Confidence threshold (τ_conf): 0.6226
+  Majority class: 0
+  Total samples processed: 969
+  Correctly predicted class 0 samples: 449
+  Correctly predicted class 1 samples: 145
+  Ground truth class 0 samples: 813
+Training epoch 1: AUC:88.35210919009778
+Training epoch 1: loss:0.3759339824318886
+Validation epoch 2: validation loss:0.5082433819770813, AUC:88.43709590942062
+saving best model in epoch  1  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/86_best.pth
+Finish training epoch 2, Val AUC: 88.43709590942062, time used: 0:00:09.687352
+Training epoch 2: AUC:90.79810110597153
+Training epoch 2: loss:0.2684384938329458
+Validation epoch 3: validation loss:0.3582223057746887, AUC:89.02844797678745
+saving best model in epoch  2  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/86_best.pth
+Finish training epoch 3, Val AUC: 89.02844797678745, time used: 0:00:09.693445
+Training epoch 3: AUC:92.53628520221471
+Training epoch 3: loss:0.23207206837832928
+Validation epoch 4: validation loss:0.3003019094467163, AUC:90.50130885924244
+saving best model in epoch  3  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/86_best.pth
+Finish training epoch 4, Val AUC: 90.50130885924244, time used: 0:00:09.576574
+Training epoch 4: AUC:94.08562558781334
+Training epoch 4: loss:0.2066556103527546
+Validation epoch 5: validation loss:0.264140784740448, AUC:90.41142334500269
+saving best model in epoch  4  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/86_best.pth
+Finish training epoch 5, Val AUC: 90.41142334500269, time used: 0:00:09.618628
+Training epoch 5: AUC:95.65746983520312
+Training epoch 5: loss:0.18339174054563046
+Validation epoch 6: validation loss:0.279489129781723, AUC:89.91153373072193
+Finish training epoch 6, Val AUC: 89.91153373072193, time used: 0:00:09.434295
+Training epoch 6: AUC:96.91651303432765
+Training epoch 6: loss:0.15637020021677017
+Validation epoch 7: validation loss:0.2619164288043976, AUC:90.56832876021068
+saving best model in epoch  6  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/86_best.pth
+Finish training epoch 7, Val AUC: 90.56832876021068, time used: 0:00:09.639208
+Training epoch 7: AUC:97.89068732930328
+Training epoch 7: loss:0.13428430445492268
+Validation epoch 8: validation loss:0.27584630250930786, AUC:90.67713754060617
+Finish training epoch 8, Val AUC: 90.67713754060617, time used: 0:00:09.200924
+Training epoch 8: AUC:98.3269314760291
+Training epoch 8: loss:0.11827983986586332
+Validation epoch 9: validation loss:0.2884637415409088, AUC:90.0652852682373
+Finish training epoch 9, Val AUC: 90.0652852682373, time used: 0:00:09.342404
+Training epoch 9: AUC:98.97093564521
+Training epoch 9: loss:0.09873955324292183
+Validation epoch 10: validation loss:0.29530248045921326, AUC:89.9832844482291
+Finish training epoch 10, Val AUC: 89.9832844482291, time used: 0:00:09.659402
+Training epoch 10: AUC:99.23383758630135
+Training epoch 10: loss:0.08560560364276171
+Validation epoch 11: validation loss:0.31620100140571594, AUC:89.3769514618223
+Finish training epoch 11, Val AUC: 89.3769514618223, time used: 0:00:09.418915
+Training epoch 11: AUC:99.42917651774283
+Training epoch 11: loss:0.0742677440866828
+Validation epoch 12: validation loss:0.3241269290447235, AUC:88.8888888888889
+Finish training epoch 12, Val AUC: 88.8888888888889, time used: 0:00:09.578782
+Testing, loaded model from  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/86_best.pth
+Testing with CEbUTAI correction: Enabled
+CEbUTAI correction applied to 0/1012 samples (0.00%)
+Final validation before calculate_metrics:
+  Logit range: [-4.000000, 4.000000]
+  Probability range: [0.017986, 0.982014]
+  Target range: [0.000000, 1.000000]
+Finish testing, testing performance:
+{'Test Overall AUC': 0.8860692892990124, 'Test auc-group_0': 0.8896151053013799, 'Test auc-group_1': 0.8732219726745274, 'Test Overall Acc': 0.8735177865612648, 'Test acc-group_0': 0.8542805100182149, 'Test acc-group_1': 0.896328293736501, 'Test DP': 0.9219393596053299, 'Test EqOpp1': 0.9548367603326813, 'Test EqOpp0': 0.9264957264957265, 'Test EqOdd': 0.9406662434142039, 'Test EqOdd_0.5': 0.9409399813328538, 'Test EqOdd_specificity_0.8': 0.9318574544422548, 'Test EqOdd_sensitivity_0.8': 0.9416412225879809, 'Test Overall ECE': 0.018245219006368763, 'Test Overall BCE': 0.27004584670066833, 'Test tpr_at_tnr_0': array(0.77777778), 'Test fnr_at_thres-group_0': 0.5111111111111111, 'Test fpr_at_thres-group_0': 0.050108932461873645, 'Test recall_at_thres-group_0': 0.4888888888888889, 'Test specificity_at_thres-group_0': 0.9498910675381264, 'Test ECE-group_0': 0.020614278596064215, 'Test BCE-group_0': 0.2972623407840729, 'Test tpr_at_tnr_1': array(0.75), 'Test fnr_at_thres-group_1': 0.5961538461538461, 'Test fpr_at_thres-group_1': 0.01703163017031628, 'Test recall_at_thres-group_1': 0.40384615384615385, 'Test specificity_at_thres-group_1': 0.9829683698296837, 'Test ECE-group_1': 0.02501599609723102, 'Test BCE-group_1': 0.23777401447296143, 'Test worst_auc': 0.8732219726745274, 'Test worst_group': 'auc-group_1', 'Test CEbUTAI_correction_rate': 0.0, 'Test CEbUTAI_total_corrections': 0, 'Test CEbUTAI_tau_unc': 0.9387446653046496, 'Test CEbUTAI_tau_conf': 0.6225657618390956}

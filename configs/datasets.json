@@ -39,13 +39,13 @@
     },
     "HAM10000":
     {
-        "image_feature_path": "yourpath",
-        "pickle_train_path": "yourpath",
-        "pickle_val_path": "yourpath",
-        "pickle_test_path": "yourpath",
-        "train_meta_path": "yourpath",
-        "val_meta_path": "yourpath",
-        "test_meta_path": "yourpath"
+        "image_feature_path": "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/HAM10000_metadata.csv",
+        "pickle_train_path": "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/split/train_images.pkl",
+        "pickle_val_path": "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/split/val_images.pkl",
+        "pickle_test_path": "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/split/test_images.pkl",
+        "train_meta_path": "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/split/new_train.csv",
+        "val_meta_path": "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/split/new_val.csv",
+        "test_meta_path": "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/split/new_test.csv"
     },
     "Fitz17k":
     {

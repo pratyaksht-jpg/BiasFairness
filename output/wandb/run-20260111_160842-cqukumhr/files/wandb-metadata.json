@@ -1,0 +1,35 @@
+{
+  "os":  "Linux-6.8.0-60-generic-x86_64-with-glibc2.17",
+  "python":  "CPython 3.8.12",
+  "startedAt":  "2026-01-11T10:38:42.662034Z",
+  "args":  [
+    "--experiment",
+    "baseline",
+    "--dataset_name",
+    "HAM10000",
+    "--total_epochs",
+    "20",
+    "--sensitive_name",
+    "Sex",
+    "--batch_size",
+    "32",
+    "--sens_classes",
+    "2",
+    "--output_dim",
+    "1",
+    "--num_classes",
+    "1"
+  ],
+  "program":  "main.py",
+  "codePath":  "main.py",
+  "codePathLocal":  "main.py",
+  "git":  {
+    "remote":  "https://github.com/ys-zong/MEDFAIR",
+    "commit":  "2fae4241b6281c974a07ad35e4fb9f839825c84c"
+  },
+  "email":  "tandonpratyaksh@gmail.com",
+  "root":  "./output/",
+  "host":  "athena",
+  "executable":  "/home/pratyakshtandon/anaconda3/envs/medfair_env/bin/python",
+  "writerId":  "q8a4y82sjpuyn1h1s8zc0bpo6w4zbu7d"
+}

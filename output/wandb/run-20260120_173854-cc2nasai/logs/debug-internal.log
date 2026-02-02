@@ -1,0 +1,11 @@
+{"time":"2026-01-20T17:38:55.277351305+05:30","level":"INFO","msg":"stream: starting","core version":"0.23.1"}
+{"time":"2026-01-20T17:38:55.682583046+05:30","level":"INFO","msg":"stream: created new stream","id":"cc2nasai"}
+{"time":"2026-01-20T17:38:55.682801745+05:30","level":"INFO","msg":"handler: started","stream_id":"cc2nasai"}
+{"time":"2026-01-20T17:38:55.683038148+05:30","level":"INFO","msg":"stream: started","id":"cc2nasai"}
+{"time":"2026-01-20T17:38:55.683147856+05:30","level":"INFO","msg":"writer: started","stream_id":"cc2nasai"}
+{"time":"2026-01-20T17:38:55.683158456+05:30","level":"INFO","msg":"sender: started","stream_id":"cc2nasai"}
+{"time":"2026-01-20T17:42:05.791034641+05:30","level":"INFO","msg":"stream: closing","id":"cc2nasai"}
+{"time":"2026-01-20T17:42:06.719914856+05:30","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-20T17:42:07.177925539+05:30","level":"INFO","msg":"handler: closed","stream_id":"cc2nasai"}
+{"time":"2026-01-20T17:42:07.177990118+05:30","level":"INFO","msg":"sender: closed","stream_id":"cc2nasai"}
+{"time":"2026-01-20T17:42:07.177996197+05:30","level":"INFO","msg":"stream: closed","id":"cc2nasai"}

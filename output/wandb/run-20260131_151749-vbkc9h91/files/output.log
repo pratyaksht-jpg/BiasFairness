@@ -1,0 +1,403 @@
+Random seed:  [9, 33, 98]
+loaded dataset  HAM10000
+Training epoch 0: AUC:86.01380035080014
+Training epoch 0: loss:0.32607424426078796
+Validation epoch 1: validation loss:0.27007181756198406, AUC:91.00099879805566
+The worst group is auc-group_0 with AUC: 0.881998199819982
+saving best model in epoch  0  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/9_best.pth
+Finish training epoch 1, Val AUC: 91.00099879805566, time used: 0:00:07.948705
+Training completed. Establishing CEbUTAI thresholds...
+Determined majority class: 0 with 6827 samples
+Class distribution: {0: 6827, 1: 1140}
+Establishing CEbUTAI thresholds using reference logic...
+Avg unc: 26.338654496668763
+Avg con: 93.42032316507715
+CEbUTAI Thresholds established:
+  Uncertainty threshold (τ_unc): 0.2634
+  Confidence threshold (τ_conf): 0.9342
+  Majority class: 0
+  Total samples processed: 969
+  Correctly predicted class 0 samples: 792
+  Correctly predicted class 1 samples: 63
+  Ground truth class 0 samples: 815
+Training epoch 1: AUC:92.56287343894302
+Training epoch 1: loss:0.2298253944516182
+Validation epoch 2: validation loss:0.2606662253383547, AUC:90.75482573453016
+The worst group is auc-group_0 with AUC: 0.8945544554455446
+saving best model in epoch  1  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/9_best.pth
+Finish training epoch 2, Val AUC: 90.75482573453016, time used: 0:00:07.529480
+Training epoch 2: AUC:95.30862750671193
+Training epoch 2: loss:0.18989691948890686
+Validation epoch 3: validation loss:0.28892937395721674, AUC:90.10152636260918
+Finish training epoch 3, Val AUC: 90.10152636260918, time used: 0:00:07.394167
+Training epoch 3: AUC:96.80137307530866
+Training epoch 3: loss:0.1590097215771675
+Validation epoch 4: validation loss:0.31648061610758305, AUC:89.42547831984238
+The worst group is auc-group_0 with AUC: 0.9001350135013502
+saving best model in epoch  3  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/9_best.pth
+Finish training epoch 4, Val AUC: 89.42547831984238, time used: 0:00:07.547286
+Training epoch 4: AUC:97.88517797399426
+Training epoch 4: loss:0.13598540869355202
+Validation epoch 5: validation loss:0.33326813858002424, AUC:90.78820659200153
+Finish training epoch 5, Val AUC: 90.78820659200153, time used: 0:00:07.399357
+Training epoch 5: AUC:98.8728814935612
+Training epoch 5: loss:0.10335323917865753
+Validation epoch 6: validation loss:0.31631246174219996, AUC:91.18624435247315
+Finish training epoch 6, Val AUC: 91.18624435247315, time used: 0:00:07.448273
+Training epoch 6: AUC:99.02350303900559
+Training epoch 6: loss:0.09083870604634285
+Validation epoch 7: validation loss:0.29821822163648903, AUC:nan
+The worst group is auc-group_1 with AUC: 0.9138679015354618
+saving best model in epoch  6  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/9_best.pth
+Finish training epoch 7, Val AUC: nan, time used: 0:00:07.593320
+Training epoch 7: AUC:99.39850354634953
+Training epoch 7: loss:0.07530849748849869
+Validation epoch 8: validation loss:0.38431613240391016, AUC:nan
+Finish training epoch 8, Val AUC: nan, time used: 0:00:07.492791
+Training epoch 8: AUC:99.53373895213865
+Training epoch 8: loss:0.06315486010164023
+Validation epoch 9: validation loss:0.40474030980840325, AUC:87.51096385177641
+Finish training epoch 9, Val AUC: 87.51096385177641, time used: 0:00:07.494914
+Training epoch 9: AUC:99.5333440812751
+Training epoch 9: loss:0.06565772984176874
+Validation epoch 10: validation loss:0.4081571875140071, AUC:89.96429281664098
+Finish training epoch 10, Val AUC: 89.96429281664098, time used: 0:00:07.525421
+Training epoch 10: AUC:99.64243311178427
+Training epoch 10: loss:0.05668656463176012
+Validation epoch 11: validation loss:0.45805822126567364, AUC:nan
+Finish training epoch 11, Val AUC: nan, time used: 0:00:07.531939
+Training epoch 11: AUC:99.81044524747135
+Training epoch 11: loss:0.04518456951901317
+Validation epoch 12: validation loss:0.3947401838377118, AUC:nan
+Finish training epoch 12, Val AUC: nan, time used: 0:00:07.546388
+CEbUTAI correction - original probs range: [0.125340, 0.125340]
+CEbUTAI correction - final probs range: [0.200272, 0.200272]
+CEbUTAI correction - original probs range: [0.084759, 0.495818]
+CEbUTAI correction - final probs range: [0.167808, 0.496654]
+CEbUTAI correction - original probs range: [0.093200, 0.358972]
+CEbUTAI correction - final probs range: [0.174560, 0.387178]
+CEbUTAI correction - original probs range: [0.109302, 0.459475]
+CEbUTAI correction - final probs range: [0.187442, 0.467580]
+CEbUTAI correction - original probs range: [0.120718, 0.211962]
+CEbUTAI correction - final probs range: [0.196574, 0.269570]
+CEbUTAI correction - original probs range: [0.076213, 0.433405]
+CEbUTAI correction - final probs range: [0.160971, 0.446724]
+CEbUTAI correction - original probs range: [0.095112, 0.452922]
+CEbUTAI correction - final probs range: [0.176090, 0.462337]
+CEbUTAI correction - original probs range: [0.085157, 0.232135]
+CEbUTAI correction - final probs range: [0.168125, 0.285708]
+CEbUTAI correction - original probs range: [0.087180, 0.107498]
+CEbUTAI correction - final probs range: [0.169744, 0.185999]
+CEbUTAI correction - original probs range: [0.100112, 0.462000]
+CEbUTAI correction - final probs range: [0.180090, 0.469600]
+CEbUTAI correction - original probs range: [0.147762, 0.245090]
+CEbUTAI correction - final probs range: [0.218210, 0.296072]
+CEbUTAI correction - original probs range: [0.079113, 0.402255]
+CEbUTAI correction - final probs range: [0.163290, 0.421804]
+CEbUTAI correction - original probs range: [0.079213, 0.323210]
+CEbUTAI correction - final probs range: [0.163371, 0.358568]
+CEbUTAI correction - original probs range: [0.088355, 0.489457]
+CEbUTAI correction - final probs range: [0.170684, 0.491566]
+CEbUTAI correction - original probs range: [0.085715, 0.322931]
+CEbUTAI correction - final probs range: [0.168572, 0.358345]
+CEbUTAI correction - original probs range: [0.329768, 0.329768]
+CEbUTAI correction - final probs range: [0.363814, 0.363814]
+Testing, loaded model from  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/9_best.pth
+Testing with CEbUTAI correction: Enabled
+CEbUTAI correction - original probs range: [0.349219, 0.350037]
+CEbUTAI correction - final probs range: [0.379375, 0.380029]
+CEbUTAI correction - original probs range: [0.081716, 0.339937]
+CEbUTAI correction - final probs range: [0.165373, 0.371950]
+CEbUTAI correction - original probs range: [0.262852, 0.399960]
+CEbUTAI correction - final probs range: [0.310281, 0.419968]
+CEbUTAI correction - original probs range: [0.094622, 0.460281]
+CEbUTAI correction - final probs range: [0.175698, 0.468225]
+CEbUTAI correction - original probs range: [0.075615, 0.436235]
+CEbUTAI correction - final probs range: [0.160492, 0.448988]
+CEbUTAI correction - original probs range: [0.075250, 0.497272]
+CEbUTAI correction - final probs range: [0.160200, 0.497817]
+CEbUTAI correction - original probs range: [0.086486, 0.384893]
+CEbUTAI correction - final probs range: [0.169189, 0.407915]
+CEbUTAI correction - original probs range: [0.129595, 0.489245]
+CEbUTAI correction - final probs range: [0.203676, 0.491396]
+CEbUTAI correction - original probs range: [0.076836, 0.357679]
+CEbUTAI correction - final probs range: [0.161469, 0.386143]
+CEbUTAI correction - original probs range: [0.089619, 0.288973]
+CEbUTAI correction - final probs range: [0.171695, 0.331179]
+CEbUTAI correction - original probs range: [0.159357, 0.481745]
+CEbUTAI correction - final probs range: [0.227485, 0.485396]
+CEbUTAI correction - original probs range: [0.085194, 0.454031]
+CEbUTAI correction - final probs range: [0.168155, 0.463225]
+CEbUTAI correction - original probs range: [0.153983, 0.477718]
+CEbUTAI correction - final probs range: [0.223187, 0.482174]
+CEbUTAI correction - original probs range: [0.110611, 0.407038]
+CEbUTAI correction - final probs range: [0.188489, 0.425631]
+CEbUTAI correction - original probs range: [0.104721, 0.315977]
+CEbUTAI correction - final probs range: [0.183777, 0.352782]
+CEbUTAI correction - original probs range: [0.088560, 0.160035]
+CEbUTAI correction - final probs range: [0.170848, 0.228028]
+CEbUTAI correction applied to 95/1012 samples (9.39%)
+Final validation before calculate_metrics:
+  Logit range: [-4.000000, 4.000000]
+  Probability range: [0.017986, 0.982014]
+  Target range: [0.000000, 1.000000]
+Finish testing, testing performance:
+{'Test Overall AUC': 0.8742067346608386, 'Test auc-group_0': 0.8782740256596466, 'Test auc-group_1': 0.8644020213363279, 'Test Overall Acc': 0.8804347826086957, 'Test acc-group_0': 0.8652094717668488, 'Test acc-group_1': 0.8984881209503239, 'Test DP': 0.9154598779638612, 'Test EqOpp1': 0.9565065279964379, 'Test EqOpp0': 0.8739316239316239, 'Test EqOdd': 0.9152190759640308, 'Test EqOdd_0.5': 0.874566991934961, 'Test EqOdd_specificity_0.8': 0.9715145893655983, 'Test EqOdd_sensitivity_0.8': 0.9563907452056872, 'Test Overall ECE': 0.048552654567634745, 'Test Overall BCE': 0.29958516359329224, 'Test tpr_at_tnr_0': array(0.82222222), 'Test fnr_at_thres-group_0': 0.4222222222222223, 'Test fpr_at_thres-group_0': 0.04357298474945537, 'Test recall_at_thres-group_0': 0.5777777777777777, 'Test specificity_at_thres-group_0': 0.9564270152505446, 'Test ECE-group_0': 0.05414679213571202, 'Test BCE-group_0': 0.3223847448825836, 'Test tpr_at_tnr_1': array(0.84717639), 'Test fnr_at_thres-group_1': 0.6538461538461539, 'Test fpr_at_thres-group_1': 0.024330900243308973, 'Test recall_at_thres-group_1': 0.34615384615384615, 'Test specificity_at_thres-group_1': 0.975669099756691, 'Test ECE-group_1': 0.050869832366511845, 'Test BCE-group_1': 0.2725505828857422, 'Test worst_auc': 0.8644020213363279, 'Test worst_group': 'auc-group_1', 'Test CEbUTAI_correction_rate': 0.09387351778656126, 'Test CEbUTAI_total_corrections': 95, 'Test CEbUTAI_tau_unc': 0.2633865449666876, 'Test CEbUTAI_tau_conf': 0.9342032316507715}
+loaded dataset  HAM10000
+Training epoch 0: AUC:85.93508243549752
+Training epoch 0: loss:0.35073187696933744
+Validation epoch 1: validation loss:0.25598927307873964, AUC:92.47790007443518
+The worst group is auc-group_0 with AUC: 0.9135463546354636
+saving best model in epoch  0  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/33_best.pth
+Finish training epoch 1, Val AUC: 92.47790007443518, time used: 0:00:07.925035
+Training completed. Establishing CEbUTAI thresholds...
+Determined majority class: 0 with 6827 samples
+Class distribution: {0: 6827, 1: 1140}
+Establishing CEbUTAI thresholds using reference logic...
+Avg unc: 30.712630392475337
+Avg con: 92.70250331447663
+CEbUTAI Thresholds established:
+  Uncertainty threshold (τ_unc): 0.3071
+  Confidence threshold (τ_conf): 0.9270
+  Majority class: 0
+  Total samples processed: 969
+  Correctly predicted class 0 samples: 801
+  Correctly predicted class 1 samples: 58
+  Ground truth class 0 samples: 813
+Training epoch 1: AUC:92.38660892210495
+Training epoch 1: loss:0.2348831149339676
+Validation epoch 2: validation loss:0.3295606840401888, AUC:90.93846616292976
+Finish training epoch 2, Val AUC: 90.93846616292976, time used: 0:00:07.877554
+Training epoch 2: AUC:94.90984752124247
+Training epoch 2: loss:0.1955118776857853
+Validation epoch 3: validation loss:0.3055396731942892, AUC:89.50619297666248
+Finish training epoch 3, Val AUC: 89.50619297666248, time used: 0:00:07.878470
+Training epoch 3: AUC:96.59019168164818
+Training epoch 3: loss:0.16358745965361596
+Validation epoch 4: validation loss:0.25008279527537525, AUC:nan
+The worst group is auc-group_0 with AUC: 0.9166066606660666
+saving best model in epoch  3  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/33_best.pth
+Finish training epoch 4, Val AUC: nan, time used: 0:00:08.001324
+Training epoch 4: AUC:97.93360911273679
+Training epoch 4: loss:0.1304939923286438
+Validation epoch 5: validation loss:0.28986704209819436, AUC:91.5163728016216
+Finish training epoch 5, Val AUC: 91.5163728016216, time used: 0:00:07.884635
+Training epoch 5: AUC:98.70000141631178
+Training epoch 5: loss:0.10931379184126853
+Validation epoch 6: validation loss:0.4298664126545191, AUC:89.25902090105878
+Finish training epoch 6, Val AUC: 89.25902090105878, time used: 0:00:07.878186
+Training epoch 6: AUC:99.04731600747104
+Training epoch 6: loss:0.09765834695100785
+Validation epoch 7: validation loss:0.3500353340059519, AUC:91.82322200757949
+Finish training epoch 7, Val AUC: 91.82322200757949, time used: 0:00:07.885981
+Training epoch 7: AUC:nan
+Training epoch 7: loss:0.0922298717200756
+Validation epoch 8: validation loss:0.39170037386065815, AUC:nan
+Finish training epoch 8, Val AUC: nan, time used: 0:00:07.903501
+Training epoch 8: AUC:99.61702621852037
+Training epoch 8: loss:0.06425826292484998
+Validation epoch 9: validation loss:0.40907520946348086, AUC:87.97226134479405
+Finish training epoch 9, Val AUC: 87.97226134479405, time used: 0:00:07.886445
+CEbUTAI correction - original probs range: [0.129574, 0.260171]
+CEbUTAI correction - final probs range: [0.203659, 0.308137]
+CEbUTAI correction - original probs range: [0.094031, 0.325828]
+CEbUTAI correction - final probs range: [0.175225, 0.360662]
+CEbUTAI correction - original probs range: [0.111108, 0.435735]
+CEbUTAI correction - final probs range: [0.188886, 0.448588]
+CEbUTAI correction - original probs range: [0.139399, 0.374326]
+CEbUTAI correction - final probs range: [0.211519, 0.399461]
+CEbUTAI correction - original probs range: [0.155760, 0.408806]
+CEbUTAI correction - final probs range: [0.224608, 0.427045]
+CEbUTAI correction - original probs range: [0.118436, 0.403749]
+CEbUTAI correction - final probs range: [0.194749, 0.422999]
+CEbUTAI correction - original probs range: [0.121722, 0.423535]
+CEbUTAI correction - final probs range: [0.197378, 0.438828]
+CEbUTAI correction - original probs range: [0.243925, 0.419027]
+CEbUTAI correction - final probs range: [0.295140, 0.435222]
+CEbUTAI correction - original probs range: [0.118078, 0.444996]
+CEbUTAI correction - final probs range: [0.194462, 0.455996]
+CEbUTAI correction - original probs range: [0.102231, 0.240760]
+CEbUTAI correction - final probs range: [0.181785, 0.292608]
+CEbUTAI correction - original probs range: [0.239959, 0.369553]
+CEbUTAI correction - final probs range: [0.291967, 0.395643]
+CEbUTAI correction - original probs range: [0.093800, 0.470967]
+CEbUTAI correction - final probs range: [0.175040, 0.476774]
+CEbUTAI correction - original probs range: [0.095851, 0.262593]
+CEbUTAI correction - final probs range: [0.176681, 0.310075]
+CEbUTAI correction - original probs range: [0.100125, 0.462212]
+CEbUTAI correction - final probs range: [0.180100, 0.469769]
+CEbUTAI correction - original probs range: [0.093696, 0.358798]
+CEbUTAI correction - final probs range: [0.174956, 0.387038]
+Testing, loaded model from  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/33_best.pth
+Testing with CEbUTAI correction: Enabled
+CEbUTAI correction - original probs range: [0.100237, 0.357291]
+CEbUTAI correction - final probs range: [0.180190, 0.385833]
+CEbUTAI correction - original probs range: [0.097921, 0.467342]
+CEbUTAI correction - final probs range: [0.178337, 0.473873]
+CEbUTAI correction - original probs range: [0.108524, 0.356002]
+CEbUTAI correction - final probs range: [0.186819, 0.384802]
+CEbUTAI correction - original probs range: [0.104532, 0.372388]
+CEbUTAI correction - final probs range: [0.183626, 0.397910]
+CEbUTAI correction - original probs range: [0.110373, 0.447810]
+CEbUTAI correction - final probs range: [0.188298, 0.458248]
+CEbUTAI correction - original probs range: [0.102622, 0.486600]
+CEbUTAI correction - final probs range: [0.182098, 0.489280]
+CEbUTAI correction - original probs range: [0.095826, 0.398737]
+CEbUTAI correction - final probs range: [0.176661, 0.418990]
+CEbUTAI correction - original probs range: [0.139680, 0.347113]
+CEbUTAI correction - final probs range: [0.211744, 0.377691]
+CEbUTAI correction - original probs range: [0.100508, 0.334722]
+CEbUTAI correction - final probs range: [0.180407, 0.367778]
+CEbUTAI correction - original probs range: [0.103168, 0.381066]
+CEbUTAI correction - final probs range: [0.182534, 0.404853]
+CEbUTAI correction - original probs range: [0.095103, 0.469909]
+CEbUTAI correction - final probs range: [0.176083, 0.475927]
+CEbUTAI correction - original probs range: [0.106639, 0.298003]
+CEbUTAI correction - final probs range: [0.185311, 0.338402]
+CEbUTAI correction - original probs range: [0.100831, 0.347642]
+CEbUTAI correction - final probs range: [0.180665, 0.378114]
+CEbUTAI correction - original probs range: [0.096170, 0.472341]
+CEbUTAI correction - final probs range: [0.176936, 0.477873]
+CEbUTAI correction - original probs range: [0.185863, 0.493160]
+CEbUTAI correction - final probs range: [0.248690, 0.494528]
+CEbUTAI correction - original probs range: [0.132217, 0.459617]
+CEbUTAI correction - final probs range: [0.205773, 0.467693]
+CEbUTAI correction applied to 168/1012 samples (16.60%)
+Final validation before calculate_metrics:
+  Logit range: [-4.000000, 4.000000]
+  Probability range: [0.017986, 0.982014]
+  Target range: [0.000000, 1.000000]
+Finish testing, testing performance:
+{'Test Overall AUC': 0.8873118018455561, 'Test auc-group_0': 0.8838537884289519, 'Test auc-group_1': 0.8869548942541643, 'Test Overall Acc': 0.8626482213438735, 'Test acc-group_0': 0.843351548269581, 'Test acc-group_1': 0.8855291576673866, 'Test DP': 0.9135872408895813, 'Test EqOpp1': 0.9484121304645134, 'Test EqOpp0': 0.9256410256410256, 'Test EqOdd': 0.9370265780527696, 'Test EqOdd_0.5': 0.8997414306667205, 'Test EqOdd_specificity_0.8': 0.9645660622474705, 'Test EqOdd_sensitivity_0.8': 0.9665150113947881, 'Test Overall ECE': 0.02339234831282803, 'Test Overall BCE': 0.2745532691478729, 'Test tpr_at_tnr_0': array(0.82416667), 'Test fnr_at_thres-group_0': 0.4666666666666667, 'Test fpr_at_thres-group_0': 0.05446623093681913, 'Test recall_at_thres-group_0': 0.5333333333333333, 'Test specificity_at_thres-group_0': 0.9455337690631809, 'Test ECE-group_0': 0.04118362611977346, 'Test BCE-group_0': 0.3173537254333496, 'Test tpr_at_tnr_1': array(0.84615385), 'Test fnr_at_thres-group_1': 0.6346153846153846, 'Test fpr_at_thres-group_1': 0.021897810218978075, 'Test recall_at_thres-group_1': 0.36538461538461536, 'Test specificity_at_thres-group_1': 0.9781021897810219, 'Test ECE-group_1': 0.023494365900658377, 'Test BCE-group_1': 0.22380289435386658, 'Test worst_auc': 0.8838537884289519, 'Test worst_group': 'auc-group_0', 'Test CEbUTAI_correction_rate': 0.16600790513833993, 'Test CEbUTAI_total_corrections': 168, 'Test CEbUTAI_tau_unc': 0.3071263039247534, 'Test CEbUTAI_tau_conf': 0.9270250331447663}
+loaded dataset  HAM10000
+Training epoch 0: AUC:86.10353228343823
+Training epoch 0: loss:0.3051255341768265
+Validation epoch 1: validation loss:0.2626916180597618, AUC:nan
+The worst group is auc-group_0 with AUC: 0.8837083708370836
+saving best model in epoch  0  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/98_best.pth
+Finish training epoch 1, Val AUC: nan, time used: 0:00:07.943278
+Training completed. Establishing CEbUTAI thresholds...
+Determined majority class: 0 with 6827 samples
+Class distribution: {0: 6827, 1: 1140}
+Establishing CEbUTAI thresholds using reference logic...
+Avg unc: 27.9398873456639
+Avg con: 92.68477756520663
+CEbUTAI Thresholds established:
+  Uncertainty threshold (τ_unc): 0.2794
+  Confidence threshold (τ_conf): 0.9268
+  Majority class: 0
+  Total samples processed: 969
+  Correctly predicted class 0 samples: 794
+  Correctly predicted class 1 samples: 65
+  Ground truth class 0 samples: 813
+Training epoch 1: AUC:92.68745218309189
+Training epoch 1: loss:0.22687558883428574
+Validation epoch 2: validation loss:0.28767516603693366, AUC:87.90469211394645
+Finish training epoch 2, Val AUC: 87.90469211394645, time used: 0:00:07.893992
+Training epoch 2: AUC:95.07467166356918
+Training epoch 2: loss:0.1917902488708496
+Validation epoch 3: validation loss:0.355531825684011, AUC:89.107282197003
+Finish training epoch 3, Val AUC: 89.107282197003, time used: 0:00:07.872411
+Training epoch 3: AUC:97.40768554394448
+Training epoch 3: loss:0.15064179116487503
+Validation epoch 4: validation loss:0.30237513524480164, AUC:nan
+The worst group is auc-group_0 with AUC: 0.9016651665166516
+saving best model in epoch  3  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/98_best.pth
+Finish training epoch 4, Val AUC: nan, time used: 0:00:08.077901
+Training epoch 4: AUC:97.67622714572096
+Training epoch 4: loss:0.13796115416288376
+Validation epoch 5: validation loss:0.3765524411574006, AUC:91.74621289193428
+The worst group is auc-group_0 with AUC: 0.9132988298829883
+saving best model in epoch  4  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/98_best.pth
+Finish training epoch 5, Val AUC: 91.74621289193428, time used: 0:00:08.144901
+Training epoch 5: AUC:98.73982568306916
+Training epoch 5: loss:0.10405824142694474
+Validation epoch 6: validation loss:0.36324726324528456, AUC:nan
+Finish training epoch 6, Val AUC: nan, time used: 0:00:08.002237
+Training epoch 6: AUC:99.17747219689196
+Training epoch 6: loss:0.09245992198586464
+Validation epoch 7: validation loss:0.3401450486853719, AUC:91.67868164290253
+Finish training epoch 7, Val AUC: 91.67868164290253, time used: 0:00:07.953939
+Training epoch 7: AUC:99.33452156762912
+Training epoch 7: loss:0.07901133811473847
+Validation epoch 8: validation loss:0.37862478010356426, AUC:nan
+Finish training epoch 8, Val AUC: nan, time used: 0:00:07.901084
+Training epoch 8: AUC:99.58340028262374
+Training epoch 8: loss:0.06464412250369787
+Validation epoch 9: validation loss:0.4522305531427264, AUC:88.64614271990276
+Finish training epoch 9, Val AUC: 88.64614271990276, time used: 0:00:07.936322
+Training epoch 9: AUC:99.59900970036269
+Training epoch 9: loss:0.06628374343365431
+Validation epoch 10: validation loss:0.43345229989790823, AUC:nan
+Finish training epoch 10, Val AUC: nan, time used: 0:00:07.969805
+CEbUTAI correction - original probs range: [0.081242, 0.364787]
+CEbUTAI correction - final probs range: [0.164994, 0.391830]
+CEbUTAI correction - original probs range: [0.111673, 0.488770]
+CEbUTAI correction - final probs range: [0.189338, 0.491016]
+CEbUTAI correction - original probs range: [0.085479, 0.421877]
+CEbUTAI correction - final probs range: [0.168383, 0.437501]
+CEbUTAI correction - original probs range: [0.116326, 0.280342]
+CEbUTAI correction - final probs range: [0.193061, 0.324273]
+CEbUTAI correction - original probs range: [0.199737, 0.452271]
+CEbUTAI correction - final probs range: [0.259790, 0.461817]
+CEbUTAI correction - original probs range: [0.384162, 0.384162]
+CEbUTAI correction - final probs range: [0.407329, 0.407329]
+CEbUTAI correction - original probs range: [0.141189, 0.369291]
+CEbUTAI correction - final probs range: [0.212951, 0.395433]
+CEbUTAI correction - original probs range: [0.128908, 0.472812]
+CEbUTAI correction - final probs range: [0.203126, 0.478250]
+CEbUTAI correction - original probs range: [0.090624, 0.232904]
+CEbUTAI correction - final probs range: [0.172500, 0.286323]
+CEbUTAI correction - original probs range: [0.088901, 0.478955]
+CEbUTAI correction - final probs range: [0.171120, 0.483164]
+CEbUTAI correction - original probs range: [0.110966, 0.334608]
+CEbUTAI correction - final probs range: [0.188773, 0.367687]
+CEbUTAI correction - original probs range: [0.156093, 0.390899]
+CEbUTAI correction - final probs range: [0.224875, 0.412719]
+CEbUTAI correction - original probs range: [0.082345, 0.429825]
+CEbUTAI correction - final probs range: [0.165876, 0.443860]
+CEbUTAI correction - original probs range: [0.125003, 0.363296]
+CEbUTAI correction - final probs range: [0.200002, 0.390637]
+CEbUTAI correction - original probs range: [0.095910, 0.381006]
+CEbUTAI correction - final probs range: [0.176728, 0.404805]
+Testing, loaded model from  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/98_best.pth
+Testing with CEbUTAI correction: Enabled
+CEbUTAI correction - original probs range: [0.106274, 0.452136]
+CEbUTAI correction - final probs range: [0.185019, 0.461709]
+CEbUTAI correction - original probs range: [0.082737, 0.447293]
+CEbUTAI correction - final probs range: [0.166189, 0.457834]
+CEbUTAI correction - original probs range: [0.093698, 0.364700]
+CEbUTAI correction - final probs range: [0.174958, 0.391760]
+CEbUTAI correction - original probs range: [0.085739, 0.366924]
+CEbUTAI correction - final probs range: [0.168591, 0.393539]
+CEbUTAI correction - original probs range: [0.117317, 0.485507]
+CEbUTAI correction - final probs range: [0.193854, 0.488406]
+CEbUTAI correction - original probs range: [0.127644, 0.408770]
+CEbUTAI correction - final probs range: [0.202116, 0.427016]
+CEbUTAI correction - original probs range: [0.095583, 0.489438]
+CEbUTAI correction - final probs range: [0.176466, 0.491550]
+CEbUTAI correction - original probs range: [0.087400, 0.436824]
+CEbUTAI correction - final probs range: [0.169920, 0.449459]
+CEbUTAI correction - original probs range: [0.143641, 0.498947]
+CEbUTAI correction - final probs range: [0.214913, 0.499158]
+CEbUTAI correction - original probs range: [0.144052, 0.443000]
+CEbUTAI correction - final probs range: [0.215242, 0.454400]
+CEbUTAI correction - original probs range: [0.080846, 0.431217]
+CEbUTAI correction - final probs range: [0.164677, 0.444973]
+CEbUTAI correction - original probs range: [0.093899, 0.482461]
+CEbUTAI correction - final probs range: [0.175119, 0.485969]
+CEbUTAI correction - original probs range: [0.115344, 0.469311]
+CEbUTAI correction - final probs range: [0.192275, 0.475448]
+CEbUTAI correction - original probs range: [0.081792, 0.358213]
+CEbUTAI correction - final probs range: [0.165434, 0.386570]
+CEbUTAI correction - original probs range: [0.082490, 0.465830]
+CEbUTAI correction - final probs range: [0.165992, 0.472664]
+CEbUTAI correction - original probs range: [0.102097, 0.352726]
+CEbUTAI correction - final probs range: [0.181677, 0.382180]
+CEbUTAI correction applied to 196/1012 samples (19.37%)
+Final validation before calculate_metrics:
+  Logit range: [-4.000000, 4.000000]
+  Probability range: [0.017986, 0.982014]
+  Target range: [0.000000, 1.000000]
+Finish testing, testing performance:
+{'Test Overall AUC': 0.9007042253521127, 'Test auc-group_0': 0.8796296296296297, 'Test auc-group_1': 0.9250421111734981, 'Test Overall Acc': 0.8982213438735178, 'Test acc-group_0': 0.8743169398907104, 'Test acc-group_1': 0.9265658747300216, 'Test DP': 0.9352091176968138, 'Test EqOpp1': 0.9592258639059841, 'Test EqOpp0': 0.97991452991453, 'Test EqOdd': 0.969570196910257, 'Test EqOdd_0.5': 0.9561309220175687, 'Test EqOdd_specificity_0.8': 0.9316356750448636, 'Test EqOdd_sensitivity_0.8': 0.9444001313795216, 'Test Overall ECE': 0.1253174892396633, 'Test Overall BCE': 0.3888899087905884, 'Test tpr_at_tnr_0': array(0.786), 'Test fnr_at_thres-group_0': 0.23333333333333328, 'Test fpr_at_thres-group_0': 0.18736383442265792, 'Test recall_at_thres-group_0': 0.7666666666666667, 'Test specificity_at_thres-group_0': 0.8126361655773421, 'Test ECE-group_0': 0.1428710438093961, 'Test BCE-group_0': 0.47071245312690735, 'Test tpr_at_tnr_1': array(0.8972028), 'Test fnr_at_thres-group_1': 0.23076923076923073, 'Test fpr_at_thres-group_1': 0.1021897810218978, 'Test recall_at_thres-group_1': 0.7692307692307693, 'Test specificity_at_thres-group_1': 0.8978102189781022, 'Test ECE-group_1': 0.10450345774826877, 'Test BCE-group_1': 0.29186931252479553, 'Test worst_auc': 0.8796296296296297, 'Test worst_group': 'auc-group_0', 'Test CEbUTAI_correction_rate': 0.19367588932806323, 'Test CEbUTAI_total_corrections': 196, 'Test CEbUTAI_tau_unc': 0.279398873456639, 'Test CEbUTAI_tau_conf': 0.9268477756520663}

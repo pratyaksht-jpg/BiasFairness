@@ -1,0 +1,46 @@
+Random seed:  [1, 97, 86]
+loaded dataset  HAM10000
+Training epoch 0: AUC:nan
+Training epoch 0: loss:0.3301669976498228
+Validation epoch 1: validation loss:0.2936325801200554, AUC:nan
+saving best model in epoch  0  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/1_best.pth
+Finish training epoch 1, Val AUC: nan, time used: 0:00:09.258891
+Training completed. Establishing CEbUTAI thresholds...
+Determined majority class: 0 with 6827 samples
+Class distribution: {0: 6827, 1: 1140}
+Establishing CEbUTAI thresholds...
+CEbUTAI Thresholds established:
+  Uncertainty threshold (τ_unc): 0.2066
+  Confidence threshold (τ_conf): 0.9150
+  Majority class: 0
+Training epoch 1: AUC:nan
+Training epoch 1: loss:0.26196441500930184
+Validation epoch 2: validation loss:0.26415984076066096, AUC:89.64797725043627
+saving best model in epoch  1  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/CEbUTAI/1_best.pth
+Finish training epoch 2, Val AUC: 89.64797725043627, time used: 0:00:09.156517
+Testing with CEbUTAI correction: Enabled
+CEbUTAI correction applied to 231/969 samples (23.84%)
+Traceback (most recent call last):
+  File "main.py", line 32, in <module>
+    pred_df = train(model, opt)
+  File "main.py", line 16, in train
+    pred_df = model.record_val()
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/CEbUTAI/CEbUTAI.py", line 444, in record_val
+    log_dict = self._test(self.val_loader, apply_cebutai=True)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/CEbUTAI/CEbUTAI.py", line 312, in _test
+    log_dict, t_predictions, pred_df = calculate_metrics(
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/utils/evaluation.py", line 448, in calculate_metrics
+    tol_predicted = (tol_output > theshold).astype('float')
+AttributeError: 'Tensor' object has no attribute 'astype'
+Traceback (most recent call last):
+  File "main.py", line 32, in <module>
+    pred_df = train(model, opt)
+  File "main.py", line 16, in train
+    pred_df = model.record_val()
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/CEbUTAI/CEbUTAI.py", line 444, in record_val
+    log_dict = self._test(self.val_loader, apply_cebutai=True)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/CEbUTAI/CEbUTAI.py", line 312, in _test
+    log_dict, t_predictions, pred_df = calculate_metrics(
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/utils/evaluation.py", line 448, in calculate_metrics
+    tol_predicted = (tol_output > theshold).astype('float')
+AttributeError: 'Tensor' object has no attribute 'astype'

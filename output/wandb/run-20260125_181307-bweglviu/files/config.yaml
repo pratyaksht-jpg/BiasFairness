@@ -1,0 +1,235 @@
+_lambda:
+    value: 0.1
+_wandb:
+    value:
+        cli_version: 0.23.1
+        e:
+            j7b0p134twambw3l8sj6ptgnel7iw4p9:
+                args:
+                    - --experiment
+                    - SWAD
+                    - --dataset_name
+                    - HAM10000
+                    - --total_epochs
+                    - "20"
+                    - --sensitive_name
+                    - Sex
+                    - --batch_size
+                    - "64"
+                    - --sens_classes
+                    - "2"
+                    - --output_dim
+                    - "1"
+                    - --num_classes
+                    - "1"
+                codePath: main.py
+                codePathLocal: main.py
+                cpu_count: 24
+                cpu_count_logical: 32
+                cudaVersion: "12.4"
+                disk:
+                    /:
+                        total: "277129773056"
+                        used: "24838516736"
+                email: tandonpratyaksh@gmail.com
+                executable: /home/pratyakshtandon/anaconda3/envs/medfair_env/bin/python
+                git:
+                    commit: 2fae4241b6281c974a07ad35e4fb9f839825c84c
+                    remote: https://github.com/ys-zong/MEDFAIR
+                gpu: NVIDIA RTX A5000
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 8192
+                      memoryTotal: "25757220864"
+                      name: NVIDIA RTX A5000
+                      uuid: GPU-dcdd0cff-a807-e520-a682-6c4aa5a7cd2d
+                host: athena
+                memory:
+                    total: "67242483712"
+                os: Linux-6.8.0-60-generic-x86_64-with-glibc2.17
+                program: main.py
+                python: CPython 3.8.12
+                root: ./output/
+                startedAt: "2026-01-25T12:43:07.651745Z"
+                writerId: j7b0p134twambw3l8sj6ptgnel7iw4p9
+        m: []
+        python_version: 3.8.12
+        t:
+            "1":
+                - 1
+                - 5
+                - 41
+                - 51
+                - 53
+            "2":
+                - 1
+                - 5
+                - 41
+                - 51
+                - 53
+            "3":
+                - 13
+                - 15
+                - 16
+                - 35
+            "4": 3.8.12
+            "5": 0.23.1
+            "12": 0.23.1
+            "13": linux-x86_64
+T_max:
+    value: 50
+adaptive:
+    value: true
+alpha:
+    value: 0.1
+aud_steps:
+    value: 1
+backbone:
+    value: cusResNet18
+batch_size:
+    value: 64
+beta:
+    value: 0.1
+class_coeff:
+    value: 1
+confidence_threshold:
+    value: 0.8
+correction_strength:
+    value: 0.1
+cross_testing:
+    value: false
+cross_testing_model_path:
+    value: ""
+cross_testing_model_path_single:
+    value: ""
+cuda:
+    value: true
+data_setting:
+    value:
+        augment: true
+        image_feature_path: /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/HAM10000_metadata.csv
+        pickle_test_path: /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/split/test_images.pkl
+        pickle_train_path: /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/split/train_images.pkl
+        pickle_val_path: /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/split/val_images.pkl
+        test_meta_path: /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/split/new_test.csv
+        train_meta_path: /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/split/new_train.csv
+        val_meta_path: /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/split/new_val.csv
+dataset_name:
+    value: HAM10000
+device:
+    value: cuda
+dropout:
+    value: 0.5
+early_stopping:
+    value: 5
+entropy_threshold_percentile:
+    value: 75
+experiment:
+    value: SWAD
+experiment_name:
+    value: test
+fair_coeff:
+    value: 1
+gamma_e:
+    value: 0.1
+gamma_od:
+    value: 0.1
+groupdro_alpha:
+    value: 0.2
+groupdro_gamma:
+    value: 0.1
+gsam_alpha:
+    value: 2
+hash:
+    value: 2e8ded03ad
+hash_id:
+    value: ""
+hyper_search:
+    value: false
+if_wandb:
+    value: true
+input_channel:
+    value: 3
+is_3d:
+    value: false
+is_tabular:
+    value: false
+lambda_e:
+    value: 0.1
+lambda_od:
+    value: 0.1
+log_freq:
+    value: 50
+lr:
+    value: 0.0001
+lr_decay_period:
+    value: 10
+lr_decay_rate:
+    value: 0.1
+model_var:
+    value: laftr-eqodd
+mu:
+    value: 0.1
+num_classes:
+    value: 1
+num_monte_carlo:
+    value: 10
+optimizer_setting:
+    value:
+        lr: 0.0001
+        optimizer: torch.optim.adam.Adam
+        weight_decay: 0.0001
+optimizer_setting2:
+    value:
+        lr: 0.0001
+        optimizer: torch.optim.adam.Adam
+        weight_decay: 0.0001
+output_dim:
+    value: 1
+pretrained:
+    value: true
+random_seed:
+    value: 0
+resample_which:
+    value: group
+resume_path:
+    value: /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/SWAD
+rho:
+    value: 2
+save_folder:
+    value: /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/SWAD
+sens_classes:
+    value: 2
+sensitive_name:
+    value: Sex
+source_domain:
+    value: ""
+step_size:
+    value: 20
+swa_annealing_epochs:
+    value: 3
+swa_lr:
+    value: 0.0001
+swa_start:
+    value: 7
+swad_n_converge:
+    value: 3
+swad_n_tolerance:
+    value: 6
+swad_tolerance_ratio:
+    value: 0.05
+target_domain:
+    value: ""
+test_mode:
+    value: false
+total_epochs:
+    value: 20
+train_sens_classes:
+    value: 2
+val_strategy:
+    value: loss
+wandb_name:
+    value: baseline
+weight_decay:
+    value: 0.0001

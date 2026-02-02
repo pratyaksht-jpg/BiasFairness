@@ -1,0 +1,1 @@
+{"_timestamp":1.769345044000631e+09,"Validation loss":0.27524906396865845,"Validation AUC":0.8101694915254237,"_wandb":{"runtime":55},"_runtime":55,"_step":27,"Training loss":0.08337984038609089,"Training AUC":0.9932635298461835}

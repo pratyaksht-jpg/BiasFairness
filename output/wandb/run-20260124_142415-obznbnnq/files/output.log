@@ -1,0 +1,50 @@
+Random seed:  [11, 37, 73]
+loaded dataset  HAM10000
+Traceback (most recent call last):
+  File "main.py", line 32, in <module>
+    pred_df = train(model, opt)
+  File "main.py", line 11, in train
+    ifbreak = model.train(epoch)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/CEbUTAI/CEbUTAI.py", line 326, in train
+    result = super().train(epoch)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 154, in train
+    self._train(self.train_loader)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/CEbUTAI/CEbUTAI.py", line 58, in _train
+    auc, train_loss = standard_train(self.opt, self.network, self.optimizer, loader, self._criterion, self.wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/utils.py", line 17, in standard_train
+    loss = _criterion(outputs, targets)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 84, in _criterion
+    return self.criterion(output, target)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/nn/modules/loss.py", line 734, in forward
+    return F.binary_cross_entropy_with_logits(input, target,
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/nn/functional.py", line 3242, in binary_cross_entropy_with_logits
+    raise ValueError(f"Target size ({target.size()}) must be the same as input size ({input.size()})")
+ValueError: Target size (torch.Size([16, 1])) must be the same as input size (torch.Size([16, 14]))
+Traceback (most recent call last):
+  File "main.py", line 32, in <module>
+    pred_df = train(model, opt)
+  File "main.py", line 11, in train
+    ifbreak = model.train(epoch)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/CEbUTAI/CEbUTAI.py", line 326, in train
+    result = super().train(epoch)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 154, in train
+    self._train(self.train_loader)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/CEbUTAI/CEbUTAI.py", line 58, in _train
+    auc, train_loss = standard_train(self.opt, self.network, self.optimizer, loader, self._criterion, self.wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/utils.py", line 17, in standard_train
+    loss = _criterion(outputs, targets)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 84, in _criterion
+    return self.criterion(output, target)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1553, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/nn/modules/module.py", line 1562, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/nn/modules/loss.py", line 734, in forward
+    return F.binary_cross_entropy_with_logits(input, target,
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/nn/functional.py", line 3242, in binary_cross_entropy_with_logits
+    raise ValueError(f"Target size ({target.size()}) must be the same as input size ({input.size()})")
+ValueError: Target size (torch.Size([16, 1])) must be the same as input size (torch.Size([16, 14]))

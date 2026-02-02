@@ -1,0 +1,106 @@
+Random seed:  [72, 67, 45]
+loaded dataset  HAM10000
+Training epoch 0: AUC:0.8044416692233138
+Training epoch 0: loss:0.4999288022518158
+Validation epoch 1: validation loss:0.5849918127059937, AUC:81.27306273062732
+saving best model in epoch  0  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/72_best.pth
+Finish training epoch 1, Val AUC: 81.27306273062732, time used: 0:00:10.829366
+Training epoch 1: AUC:0.885006573303456
+Training epoch 1: loss:0.3417109213769436
+Validation epoch 2: validation loss:0.5272759199142456, AUC:85.3218532185322
+saving best model in epoch  1  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/72_best.pth
+Finish training epoch 2, Val AUC: 85.3218532185322, time used: 0:00:09.277066
+Training epoch 2: AUC:0.9202552108929265
+Training epoch 2: loss:0.24856684543192387
+Validation epoch 3: validation loss:0.3457454442977905, AUC:85.44248904027502
+saving best model in epoch  2  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/72_best.pth
+Finish training epoch 3, Val AUC: 85.44248904027502, time used: 0:00:08.705235
+Training epoch 3: AUC:0.9208235112089663
+Training epoch 3: loss:0.23620866052806377
+Validation epoch 4: validation loss:0.3195720613002777, AUC:86.4107294919103
+saving best model in epoch  3  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/72_best.pth
+Finish training epoch 4, Val AUC: 86.4107294919103, time used: 0:00:08.782679
+Training epoch 4: AUC:0.939629855118594
+Training epoch 4: loss:0.19905528984963894
+Validation epoch 5: validation loss:0.34696322679519653, AUC:87.6817422020374
+Finish training epoch 5, Val AUC: 87.6817422020374, time used: 0:00:08.660633
+Training epoch 5: AUC:0.9540835302620615
+Training epoch 5: loss:0.18369383737444878
+Validation epoch 6: validation loss:0.3181980550289154, AUC:86.24120856593181
+saving best model in epoch  5  in  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/72_best.pth
+Finish training epoch 6, Val AUC: 86.24120856593181, time used: 0:00:08.804020
+Training epoch 6: AUC:0.9666193367572952
+Training epoch 6: loss:0.15873099863529205
+Validation epoch 7: validation loss:0.335445761680603, AUC:86.60705837827611
+Finish training epoch 7, Val AUC: 86.60705837827611, time used: 0:00:08.627695
+Training epoch 7: AUC:0.9759081815368145
+Training epoch 7: loss:0.13808174431324005
+Validation epoch 8: validation loss:0.34165477752685547, AUC:84.67767369981391
+Finish training epoch 8, Val AUC: 84.67767369981391, time used: 0:00:08.645661
+Training epoch 8: AUC:0.9819380624587475
+Training epoch 8: loss:0.12438488937914371
+Validation epoch 9: validation loss:0.332001268863678, AUC:86.03147569937238
+Finish training epoch 9, Val AUC: 86.03147569937238, time used: 0:00:08.832192
+Training epoch 9: AUC:0.9871700932845867
+Training epoch 9: loss:0.10019353590905666
+Validation epoch 10: validation loss:0.3650224208831787, AUC:85.60333680259879
+Finish training epoch 10, Val AUC: 85.60333680259879, time used: 0:00:08.907562
+Training epoch 10: AUC:0.9902508088481692
+Training epoch 10: loss:0.09124113898724318
+Validation epoch 11: validation loss:0.40495565533638, AUC:82.55826789037121
+Finish training epoch 11, Val AUC: 82.55826789037121, time used: 0:00:08.666385
+Validation performance:  {'Val Overall AUC': 0.8624120856593182, 'Val auc-group_0': 0.8462196219621961, 'Val auc-group_1': 0.8798927613941019, 'Val Overall Acc': 0.8606811145510835, 'Val acc-group_0': 0.833641404805915, 'Val acc-group_1': 0.8948598130841121, 'Val DP': 0.981325686250799, 'Val EqOpp1': 0.9814769680721424, 'Val EqOpp0': 0.8322232223222322, 'Val EqOdd': 0.9068500951971873, 'Val EqOdd_0.5': 0.9312362000275095, 'Val EqOdd_specificity_0.8': 0.9557391295429811, 'Val EqOdd_sensitivity_0.8': 0.9612021993084027, 'Val Overall ECE': 0.0510536473402052, 'Val Overall BCE': 0.3241680885982427, 'Val tpr_at_tnr_0': array(0.63366337), 'Val fnr_at_thres-group_0': 0.594059405940594, 'Val fpr_at_thres-group_0': 0.05909090909090908, 'Val recall_at_thres-group_0': 0.40594059405940597, 'Val specificity_at_thres-group_0': 0.9409090909090909, 'Val ECE-group_0': 0.06771256301901518, 'Val BCE-group_0': 0.37427866421604655, 'Val tpr_at_tnr_1': array(0.73818182), 'Val fnr_at_thres-group_1': 0.4727272727272728, 'Val fpr_at_thres-group_1': 0.04289544235924936, 'Val recall_at_thres-group_1': 0.5272727272727272, 'Val specificity_at_thres-group_1': 0.9571045576407506, 'Val ECE-group_1': 0.03569187487260151, 'Val BCE-group_1': 0.2608273843710654, 'Val worst_auc': 0.8462196219621961, 'Val worst_group': 'auc-group_0', 'Val Overall FPR': 0.08241082410824108, 'Val Overall FNR': 0.4358974358974359, 'Val FPR-group_0': 0.0909, 'Val FPR-group_1': 0.0724, 'Val FNR-group_0': 0.495, 'Val FNR-group_1': 0.3273}
+Testing, loaded model from  /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/GroupDRO/72_best.pth
+Traceback (most recent call last):
+  File "main.py", line 35, in <module>
+    pred_df = model.test()
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 204, in test
+    log_dict = self._test(self.test_loader)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/GroupDRO/GroupDRO.py", line 133, in _test
+    for i, (images, targets, sensitive_attr, index) in enumerate(loader):
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 630, in __next__
+    data = self._next_data()
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1344, in _next_data
+    return self._process_data(data)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1370, in _process_data
+    data.reraise()
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/_utils.py", line 706, in reraise
+    raise exception
+IndexError: Caught IndexError in DataLoader worker process 0.
+Original Traceback (most recent call last):
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/utils/data/_utils/worker.py", line 309, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/datasets/HAM10000.py", line 24, in __getitem__
+    img = Image.fromarray(self.tol_images[idx])
+IndexError: list index out of range
+
+Traceback (most recent call last):
+  File "main.py", line 35, in <module>
+    pred_df = model.test()
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 204, in test
+    log_dict = self._test(self.test_loader)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/GroupDRO/GroupDRO.py", line 133, in _test
+    for i, (images, targets, sensitive_attr, index) in enumerate(loader):
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 630, in __next__
+    data = self._next_data()
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1344, in _next_data
+    return self._process_data(data)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/utils/data/dataloader.py", line 1370, in _process_data
+    data.reraise()
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/_utils.py", line 706, in reraise
+    raise exception
+IndexError: Caught IndexError in DataLoader worker process 0.
+Original Traceback (most recent call last):
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/utils/data/_utils/worker.py", line 309, in _worker_loop
+    data = fetcher.fetch(index)  # type: ignore[possibly-undefined]
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/utils/data/_utils/fetch.py", line 52, in fetch
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/torch/utils/data/_utils/fetch.py", line 52, in <listcomp>
+    data = [self.dataset[idx] for idx in possibly_batched_index]
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/datasets/HAM10000.py", line 24, in __getitem__
+    img = Image.fromarray(self.tol_images[idx])
+IndexError: list index out of range

@@ -2,7 +2,7 @@
     "project" : "MEDFAIR",
     "name": "baseline",
     "dir": "./output/",
-    "entity": "yourname",
+    "entity": "tandonpratyaksh-indian-institute-of-science",
     "allow_val_change": true,
     "sync_tensorboard": true,
     "tags": ["all"],

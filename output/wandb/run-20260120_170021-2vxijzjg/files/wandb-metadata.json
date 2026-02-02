@@ -1,0 +1,58 @@
+{
+  "os":  "Linux-6.8.0-60-generic-x86_64-with-glibc2.17",
+  "python":  "CPython 3.8.12",
+  "startedAt":  "2026-01-20T11:30:21.835298Z",
+  "args":  [
+    "--experiment",
+    "GroupDRO",
+    "--dataset_name",
+    "HAM10000",
+    "--total_epochs",
+    "20",
+    "--sensitive_name",
+    "Sex",
+    "--batch_size",
+    "1024",
+    "--sens_classes",
+    "2",
+    "--output_dim",
+    "1",
+    "--num_classes",
+    "1"
+  ],
+  "program":  "main.py",
+  "codePath":  "main.py",
+  "codePathLocal":  "main.py",
+  "git":  {
+    "remote":  "https://github.com/ys-zong/MEDFAIR",
+    "commit":  "2fae4241b6281c974a07ad35e4fb9f839825c84c"
+  },
+  "email":  "tandonpratyaksh@gmail.com",
+  "root":  "./output/",
+  "host":  "athena",
+  "executable":  "/home/pratyakshtandon/anaconda3/envs/medfair_env/bin/python",
+  "cpu_count":  24,
+  "cpu_count_logical":  32,
+  "gpu":  "NVIDIA RTX A5000",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "277129773056",
+      "used":  "24871116800"
+    }
+  },
+  "memory":  {
+    "total":  "67242483712"
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA RTX A5000",
+      "memoryTotal":  "25757220864",
+      "cudaCores":  8192,
+      "architecture":  "Ampere",
+      "uuid":  "GPU-dcdd0cff-a807-e520-a682-6c4aa5a7cd2d"
+    }
+  ],
+  "cudaVersion":  "12.4",
+  "writerId":  "f7e0rhx7nw5lefm5m7ijaiqdfetunwho"
+}

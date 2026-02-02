@@ -1,0 +1,33 @@
+Random seed:  [44, 9, 85]
+Traceback (most recent call last):
+  File "main.py", line 31, in <module>
+    model = basics.get_model(opt, wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/utils/basics.py", line 36, in get_model
+    model = model_name(opt, wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/GroupDRO/GroupDRO.py", line 16, in __init__
+    super(GroupDRO, self).__init__(opt, wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 59, in __init__
+    self.set_data(opt)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 73, in set_data
+    self.train_data, self.val_data, self.test_data, self.train_loader, self.val_loader, self.test_loader, self.val_meta, self.test_meta = get_dataset(opt)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/datasets/utils.py", line 110, in get_dataset
+    train_data = dataset_name(train_meta, pickle_train_path, opt['sensitive_name'], opt['train_sens_classes'], transform_train)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/datasets/HAM10000.py", line 13, in __init__
+    with open(path_to_pickles, 'rb') as f:
+FileNotFoundError: [Errno 2] No such file or directory: '/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/split/train_images.pkl'
+Traceback (most recent call last):
+  File "main.py", line 31, in <module>
+    model = basics.get_model(opt, wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/utils/basics.py", line 36, in get_model
+    model = model_name(opt, wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/GroupDRO/GroupDRO.py", line 16, in __init__
+    super(GroupDRO, self).__init__(opt, wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 59, in __init__
+    self.set_data(opt)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 73, in set_data
+    self.train_data, self.val_data, self.test_data, self.train_loader, self.val_loader, self.test_loader, self.val_meta, self.test_meta = get_dataset(opt)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/datasets/utils.py", line 110, in get_dataset
+    train_data = dataset_name(train_meta, pickle_train_path, opt['sensitive_name'], opt['train_sens_classes'], transform_train)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/datasets/HAM10000.py", line 13, in __init__
+    with open(path_to_pickles, 'rb') as f:
+FileNotFoundError: [Errno 2] No such file or directory: '/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/archive/HAM10000/split/train_images.pkl'

@@ -1,0 +1,212 @@
+_lambda:
+    value: 0.1
+_wandb:
+    value:
+        cli_version: 0.23.1
+        e:
+            smwmvbh2mnsdlnxbr2bt2kc38rw5gsr2:
+                args:
+                    - --experiment
+                    - baseline
+                    - --dataset_name
+                    - HAM10000
+                    - --total_epochs
+                    - "20"
+                    - --sensitive_name
+                    - Sex
+                    - --batch_size
+                    - "32"
+                    - --sens_classes
+                    - "2"
+                    - --output_dim
+                    - "1"
+                    - --num_classes
+                    - "1"
+                codePath: main.py
+                codePathLocal: main.py
+                email: tandonpratyaksh@gmail.com
+                executable: /home/pratyakshtandon/anaconda3/envs/medfair_env/bin/python
+                git:
+                    commit: 2fae4241b6281c974a07ad35e4fb9f839825c84c
+                    remote: https://github.com/ys-zong/MEDFAIR
+                host: athena
+                os: Linux-6.8.0-60-generic-x86_64-with-glibc2.17
+                program: main.py
+                python: CPython 3.8.12
+                root: ./output/
+                startedAt: "2026-01-11T10:31:22.059911Z"
+                writerId: smwmvbh2mnsdlnxbr2bt2kc38rw5gsr2
+        m: []
+        python_version: 3.8.12
+        t:
+            "1":
+                - 1
+                - 5
+                - 41
+                - 51
+                - 53
+            "2":
+                - 1
+                - 5
+                - 41
+                - 51
+                - 53
+            "3":
+                - 13
+                - 15
+                - 16
+                - 35
+            "4": 3.8.12
+            "5": 0.23.1
+            "12": 0.23.1
+            "13": linux-x86_64
+T_max:
+    value: 50
+adaptive:
+    value: true
+alpha:
+    value: 0.1
+aud_steps:
+    value: 1
+backbone:
+    value: cusResNet18
+batch_size:
+    value: 32
+beta:
+    value: 0.1
+class_coeff:
+    value: 1
+cross_testing:
+    value: false
+cross_testing_model_path:
+    value: ""
+cross_testing_model_path_single:
+    value: ""
+cuda:
+    value: true
+data_setting:
+    value:
+        augment: true
+        image_feature_path: yourpath
+        pickle_test_path: yourpath
+        pickle_train_path: yourpath
+        pickle_val_path: yourpath
+        test_meta_path: yourpath
+        train_meta_path: yourpath
+        val_meta_path: yourpath
+dataset_name:
+    value: HAM10000
+device:
+    value: cuda
+dropout:
+    value: 0.5
+early_stopping:
+    value: 5
+experiment:
+    value: baseline
+experiment_name:
+    value: test
+fair_coeff:
+    value: 1
+gamma_e:
+    value: 0.1
+gamma_od:
+    value: 0.1
+groupdro_alpha:
+    value: 0.2
+groupdro_gamma:
+    value: 0.1
+gsam_alpha:
+    value: 2
+hash:
+    value: dd7cb8022b
+hash_id:
+    value: ""
+hyper_search:
+    value: false
+if_wandb:
+    value: true
+input_channel:
+    value: 3
+is_3d:
+    value: false
+is_tabular:
+    value: false
+lambda_e:
+    value: 0.1
+lambda_od:
+    value: 0.1
+log_freq:
+    value: 50
+lr:
+    value: 0.0001
+lr_decay_period:
+    value: 10
+lr_decay_rate:
+    value: 0.1
+model_var:
+    value: laftr-eqodd
+mu:
+    value: 0.1
+num_classes:
+    value: 1
+num_monte_carlo:
+    value: 10
+optimizer_setting:
+    value:
+        lr: 0.0001
+        optimizer: torch.optim.adam.Adam
+        weight_decay: 0.0001
+optimizer_setting2:
+    value:
+        lr: 0.0001
+        optimizer: torch.optim.adam.Adam
+        weight_decay: 0.0001
+output_dim:
+    value: 1
+pretrained:
+    value: true
+random_seed:
+    value: 0
+resample_which:
+    value: group
+resume_path:
+    value: /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/baseline
+rho:
+    value: 2
+save_folder:
+    value: /home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/fariness_data/model_records/HAM10000/Sex/cusResNet18/baseline
+sens_classes:
+    value: 2
+sensitive_name:
+    value: Sex
+source_domain:
+    value: ""
+step_size:
+    value: 20
+swa_annealing_epochs:
+    value: 3
+swa_lr:
+    value: 0.0001
+swa_start:
+    value: 7
+swad_n_converge:
+    value: 3
+swad_n_tolerance:
+    value: 6
+swad_tolerance_ratio:
+    value: 0.05
+target_domain:
+    value: ""
+test_mode:
+    value: false
+total_epochs:
+    value: 20
+train_sens_classes:
+    value: 2
+val_strategy:
+    value: loss
+wandb_name:
+    value: baseline
+weight_decay:
+    value: 0.0001

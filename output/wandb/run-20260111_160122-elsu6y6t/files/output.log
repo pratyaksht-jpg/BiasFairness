@@ -1,0 +1,27 @@
+Random seed:  [28, 82, 67]
+Traceback (most recent call last):
+  File "main.py", line 31, in <module>
+    model = basics.get_model(opt, wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/utils/basics.py", line 36, in get_model
+    model = model_name(opt, wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/baseline/baseline.py", line 8, in __init__
+    super(baseline, self).__init__(opt, wandb)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 59, in __init__
+    self.set_data(opt)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/models/basenet.py", line 73, in set_data
+    self.train_data, self.val_data, self.test_data, self.train_loader, self.val_loader, self.test_loader, self.val_meta, self.test_meta = get_dataset(opt)
+  File "/home/pratyakshtandon/Documents/Bias Mitigation/MEDFAIR Paper and Code implementation/MEDFAIR/datasets/utils.py", line 81, in get_dataset
+    train_meta = pd.read_csv(data_setting['train_meta_path'])
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/pandas/io/parsers.py", line 688, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/pandas/io/parsers.py", line 454, in _read
+    parser = TextFileReader(fp_or_buf, **kwds)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/pandas/io/parsers.py", line 948, in __init__
+    self._make_engine(self.engine)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/pandas/io/parsers.py", line 1180, in _make_engine
+    self._engine = CParserWrapper(self.f, **self.options)
+  File "/home/pratyakshtandon/anaconda3/envs/medfair_env/lib/python3.8/site-packages/pandas/io/parsers.py", line 2010, in __init__
+    self._reader = parsers.TextReader(src, **kwds)
+  File "pandas/_libs/parsers.pyx", line 382, in pandas._libs.parsers.TextReader.__cinit__
+  File "pandas/_libs/parsers.pyx", line 674, in pandas._libs.parsers.TextReader._setup_parser_source
+FileNotFoundError: [Errno 2] No such file or directory: 'yourpath'
